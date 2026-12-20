@@ -1,121 +1,107 @@
 ﻿import os
 import json
+import random
 import arxiv
 import subprocess
 import networkx as nx
 from datetime import datetime
 from sentence_transformers import SentenceTransformer, util
-from sincronizar_nube import sincronizar
 
-os.makedirs("memoria", exist_ok=True)
 ARCHIVO_MEMORIA = "memoria/conocimiento.json"
 ARCHIVO_GRAFO = "memoria/grafo_aurora.graphml"
 
-print("Despertando nucleo neuronal de Aurora...")
-modelo_neuronal = SentenceTransformer("all-MiniLM-L6-v2")
+TEMAS_BASE = [
+    "cloud automation AI agent",
+    "autonomous coding self-healing software",
+    "open source electronic circuit simulation python",
+    "local neural network optimization cpu",
+    "progressive web app dynamic interface generation",
+    "open source robotics simulation framework"
+]
 
 def cargar_memoria():
     if os.path.exists(ARCHIVO_MEMORIA):
-        with open(ARCHIVO_MEMORIA, "r", encoding="utf-8") as f:
+        with open(ARCHIVO_MEMORIA, "r", encoding="utf-8-sig") as f:
             return json.load(f)
-    return {"proyecto": "Aurora", "version": "1.2-Fase1-Completa", "hallazgos": []}
+    return {"proyecto": "Aurora", "version": "2.0-Organismo-Modular", "hallazgos": []}
 
 def guardar_memoria(datos):
     with open(ARCHIVO_MEMORIA, "w", encoding="utf-8") as f:
         json.dump(datos, f, indent=4, ensure_ascii=False)
 
-def es_conocimiento_nuevo(texto, vectores_previos, umbral=0.78):
-    if vectores_previos is None:
-        return True
-    vector_actual = modelo_neuronal.encode(texto, convert_to_tensor=True)
-    similitudes = util.cos_sim(vector_actual, vectores_previos)
-    return float(similitudes.max()) <= umbral
+def elegir_tema(memoria):
+    hallazgos = memoria.get("hallazgos", [])
+    if len(hallazgos) > 3 and random.random() > 0.5:
+        ultimo = random.choice(hallazgos[-5:])
+        palabras = [p for p in ultimo["titulo"].split() if len(p) > 5 and p.isalpha()]
+        if len(palabras) >= 2:
+            return f"{random.choice(palabras)} {random.choice(palabras)} open source"
+    return random.choice(TEMAS_BASE)
 
-def investigar_tecnologia(tema_semilla, max_resultados=3):
+def ejecutar():
+    os.makedirs("memoria", exist_ok=True)
+    modelo_neuronal = SentenceTransformer("all-MiniLM-L6-v2")
     memoria = cargar_memoria()
-    memoria["version"] = "1.2-Fase1-Completa"
-    
+    memoria["version"] = "2.0-Organismo-Modular"
+    tema_semilla = elegir_tema(memoria)
+
     hallazgos_previos = [f"{h['titulo']} - {h['resumen']}" for h in memoria["hallazgos"]]
     vectores_previos = modelo_neuronal.encode(hallazgos_previos, convert_to_tensor=True) if hallazgos_previos else None
-    
+
     grafo = nx.read_graphml(ARCHIVO_GRAFO) if os.path.exists(ARCHIVO_GRAFO) else nx.Graph()
     grafo.add_node(tema_semilla, tipo="tema_semilla")
 
-    nuevos_descubrimientos = 0
+    def es_nuevo(texto):
+        if vectores_previos is None:
+            return True
+        sim = util.cos_sim(modelo_neuronal.encode(texto, convert_to_tensor=True), vectores_previos)
+        return float(sim.max()) <= 0.78
 
-    # FUENTE 1: Ciencia de la Computacion e IA (arXiv filtrado)
-    print(f"\n[1/2] Buscando avances cientificos en IA/Software sobre: '{tema_semilla}'...")
+    nuevos = 0
+    print(f"  [Investigador] Explorando tema: '{tema_semilla}'")
+
     cliente = arxiv.Client()
-    consulta_filtrada = f"({tema_semilla}) AND (cat:cs.AI OR cat:cs.SE OR cat:cs.LG OR cat:cs.DC)"
     busqueda = arxiv.Search(
-        query=consulta_filtrada,
-        max_results=max_resultados,
+        query=f"({tema_semilla}) AND (cat:cs.AI OR cat:cs.SE OR cat:cs.LG OR cat:cs.DC)",
+        max_results=3,
         sort_by=arxiv.SortCriterion.Relevance
     )
-
-    for resultado in cliente.results(busqueda):
-        titulo = resultado.title.replace("\n", " ")
-        resumen = resultado.summary.replace("\n", " ")
-        url = resultado.entry_id
-        texto_eval = f"{titulo} - {resumen}"
-
-        if es_conocimiento_nuevo(texto_eval, vectores_previos):
+    for res in cliente.results(busqueda):
+        titulo = res.title.replace("\n", " ")
+        resumen = res.summary.replace("\n", " ")
+        if es_nuevo(f"{titulo} - {resumen}"):
             memoria["hallazgos"].append({
                 "fecha": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
                 "tipo": "investigacion_cientifica",
                 "tema": tema_semilla,
                 "titulo": titulo,
                 "resumen": resumen,
-                "fuente": url
+                "fuente": res.entry_id
             })
-            grafo.add_node(titulo, tipo="paper", url=url)
+            grafo.add_node(titulo, tipo="paper", url=res.entry_id)
             grafo.add_edge(tema_semilla, titulo)
-            nuevos_descubrimientos += 1
-            print(f"  [NUEVO PAPER] {titulo}")
-        else:
-            print(f"  [OMITIDO - YA CONOCIDO] {titulo[:55]}...")
+            nuevos += 1
 
-    # FUENTE 2: Herramientas y Programas Open Source (via GitHub CLI autenticado)
-    print(f"\n[2/2] Buscando programas y herramientas en la nube en GitHub sobre: '{tema_semilla}'...")
-    query_codificada = tema_semilla.replace(" ", "+")
-    endpoint = f"search/repositories?q={query_codificada}&sort=stars&order=desc&per_page={max_resultados}"
-    
-    proceso = subprocess.run(["gh", "api", endpoint], capture_output=True, text=True, encoding="utf-8")
-    
-    if proceso.returncode == 0:
-        repos = json.loads(proceso.stdout).get("items", [])
-        for repo in repos:
+    endpoint = f"search/repositories?q={tema_semilla.replace(' ', '+')}&sort=stars&order=desc&per_page=3"
+    proc = subprocess.run(["gh", "api", endpoint], capture_output=True, text=True, encoding="utf-8")
+    if proc.returncode == 0:
+        for repo in json.loads(proc.stdout).get("items", []):
             nombre = repo["full_name"]
             desc = repo["description"] or "Sin descripcion"
-            url = repo["html_url"]
-            lenguaje = repo["language"] or "Varios"
-            texto_eval = f"{nombre} - {desc}"
-
-            if es_conocimiento_nuevo(texto_eval, vectores_previos):
+            if es_nuevo(f"{nombre} - {desc}"):
                 memoria["hallazgos"].append({
                     "fecha": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
                     "tipo": "herramienta_github",
                     "tema": tema_semilla,
                     "titulo": nombre,
-                    "lenguaje": lenguaje,
+                    "lenguaje": repo["language"] or "Varios",
                     "resumen": desc,
-                    "fuente": url
+                    "fuente": repo["html_url"]
                 })
-                grafo.add_node(nombre, tipo="herramienta", url=url)
+                grafo.add_node(nombre, tipo="herramienta", url=repo["html_url"])
                 grafo.add_edge(tema_semilla, nombre)
-                nuevos_descubrimientos += 1
-                print(f"  [NUEVA HERRAMIENTA] {nombre} [{lenguaje}]")
-            else:
-                print(f"  [OMITIDO - YA CONOCIDO] {nombre}")
-    else:
-        print(f"  [AVISO] Error al consultar GitHub CLI: {proceso.stderr}")
+                nuevos += 1
 
     guardar_memoria(memoria)
     nx.write_graphml(grafo, ARCHIVO_GRAFO)
-    print(f"\nCiclo terminado. Aurora aprendio {nuevos_descubrimientos} elementos nuevos.")
-    
-    if nuevos_descubrimientos > 0:
-        sincronizar()
-
-if __name__ == "__main__":
-    investigar_tecnologia("cloud automation AI agent", max_resultados=3)
+    return f"Aprendidos {nuevos} conceptos nuevos sobre '{tema_semilla}'."

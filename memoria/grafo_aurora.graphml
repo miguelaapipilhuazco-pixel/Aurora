@@ -47,6 +47,33 @@
   <data key="d0">herramienta</data>
   <data key="d1">https://github.com/AnasOujja/LocalAI</data>
 </node>
+<node id="open source robotics simulation framework">
+  <data key="d0">tema_semilla</data>
+</node>
+<node id="Envisioning Agentic Robotics: A New Era of Robotic Systems">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2611.18359v3</data>
+</node>
+<node id="HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2611.11789v1</data>
+</node>
+<node id="Evaluating Gemini Robotics Policies in a Veo World Simulator">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2512.10675v2</data>
+</node>
+<node id="PetoiCamp/OpenCat-Quadruped-Robot">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/PetoiCamp/OpenCat-Quadruped-Robot</data>
+</node>
+<node id="mani-skill/ManiSkill">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/mani-skill/ManiSkill</data>
+</node>
+<node id="PetoiCamp/OpenCatEsp32-Quadruped-Robot">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot</data>
+</node>
 <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"/>
 <edge source="cloud automation AI agent" target="Foundations of GenIR"/>
 <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems"/>
@@ -57,4 +84,10 @@
 <edge source="local neural network optimization cpu" target="Masked Conditional Neural Networks for Audio Classification"/>
 <edge source="local neural network optimization cpu" target="Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set"/>
 <edge source="local neural network optimization cpu" target="AnasOujja/LocalAI"/>
+<edge source="open source robotics simulation framework" target="Envisioning Agentic Robotics: A New Era of Robotic Systems"/>
+<edge source="open source robotics simulation framework" target="HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks"/>
+<edge source="open source robotics simulation framework" target="Evaluating Gemini Robotics Policies in a Veo World Simulator"/>
+<edge source="open source robotics simulation framework" target="PetoiCamp/OpenCat-Quadruped-Robot"/>
+<edge source="open source robotics simulation framework" target="mani-skill/ManiSkill"/>
+<edge source="open source robotics simulation framework" target="PetoiCamp/OpenCatEsp32-Quadruped-Robot"/>
 </graph></graphml>

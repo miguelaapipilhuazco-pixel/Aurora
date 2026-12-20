@@ -1,6 +1,6 @@
 {
     "proyecto": "Aurora",
-    "version": "1.2-Fase1-Completa",
+    "version": "2.0-Organismo-Modular",
     "hallazgos": [
         {
             "fecha": "2026-12-20 15:27:33",
@@ -93,6 +93,57 @@
             "lenguaje": "Python",
             "resumen": "A PyTorch training system that streams neural-network layers and optimizer state between disk and RAM, allowing models larger than available memory to be trained on CPU.",
             "fuente": "https://github.com/AnasOujja/LocalAI"
+        },
+        {
+            "fecha": "2026-12-20 15:53:14",
+            "tipo": "investigacion_cientifica",
+            "tema": "open source robotics simulation framework",
+            "titulo": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
+            "resumen": "The release of GPT-6 Astra marks the emergence of a new paradigm in robotics: agentic robotics. Within weeks, frontier models with agentic harnesses matched or exceeded task-specific policies on many embodied benchmarks. Instead of training a dedicated policy for each family of tasks, an agentic robotic system applies a foundation model to open-world embodied tasks. It operates in a closed loop: observing the environment, interpreting user intent, reasoning about the task, invoking skills and tools, verifying outcomes, and adapting its strategy. Despite these advances, the community has yet to converge on a shared definition, a reliable evaluation framework, or a research roadmap. We argue that Embodied System 2, realized by a foundation model together with an embodied harness, forms the decision-making core of agentic robotics. Its central challenge is to translate general-purpose reasoning into effective and verifiable actions under physical constraints such as limited reaction time, mechanical limits, unpredictable environment changes, and irreversible consequences. Motivated by this perspective, we propose an evaluation framework that measures both model capabilities and closed-loop system performance. Furthermore, we identify the principles that carry over from digital to physical agents and the challenges that must be addressed to achieve reliable physical autonomy. On top of the Embodied System 2 and the evaluation framework, we envision a research roadmap toward sustained autonomy: the ability to perform work safely and reliably with progressively broader responsibility, from executing individual primitives to fulfilling standing roles.",
+            "fuente": "http://arxiv.org/abs/2611.18359v3"
+        },
+        {
+            "fecha": "2026-12-20 15:53:14",
+            "tipo": "investigacion_cientifica",
+            "tema": "open source robotics simulation framework",
+            "titulo": "HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks",
+            "resumen": "Robots are typically evaluated in episodes that begin from a reset, while industrial work consists of repeated jobs whose outcomes affect subsequent operations. Evaluating such work at scale requires simulation of task-critical physical interactions, construction of industrial environments, and measurements of performance as scene state persists. We present HOLIDAYFACTORY 1.0, a framework for simulating, generating, and evaluating industrial robot work. Given a human-specified workplace and task, the framework defines a world pairing a scenario of scene variants and process logic with an evaluation defining a job, metrics, and a rubric. HOLIDAYFACTORY 1.0 comprises three components. HOLIDAY-SIM extends Newton's SDF-based hydroelastic contact with additional constitutive laws and a semi-implicit primal-dual solver, couples stateful actuator dynamics to articulated motion, and derives tactile and joint observations from simulated states. Agentic world construction generates simulation-ready assets and scene variants using geometric and interaction checks, and proposes task-conditioned evaluations for human confirmation and executable checks. 24/7-BENCH introduces seven industrial tasks in which jobs are evaluated without resetting the scene, measuring completed, failed, and unfinished jobs, throughput, latency, and motor energy. Controlled studies characterize the proposed contact, actuator, and tactile models and examine the effectiveness of verification-guided world construction. Experiments on scene and evaluation generation further reveal the limitations of model critics and the difficulty of ensuring that generated evaluations faithfully capture task requirements. We examine job-level evaluations with scripted trajectories (e.g., code-as-policy) but have not yet compared policies over persistent runs.",
+            "fuente": "http://arxiv.org/abs/2611.11789v1"
+        },
+        {
+            "fecha": "2026-12-20 15:53:14",
+            "tipo": "investigacion_cientifica",
+            "tema": "open source robotics simulation framework",
+            "titulo": "Evaluating Gemini Robotics Policies in a Veo World Simulator",
+            "resumen": "Generative world models hold significant potential for simulating interactions with visuomotor policies in varied environments. Frontier video models can enable generation of realistic observations and environment interactions in a scalable and general manner. However, the use of video models in robotics has been limited primarily to in-distribution evaluations, i.e., scenarios that are similar to ones used to train the policy or fine-tune the base video model. In this report, we demonstrate that video models can be used for the entire spectrum of policy evaluation use cases in robotics: from assessing nominal performance to out-of-distribution (OOD) generalization, and probing physical and semantic safety. We introduce a generative evaluation system built upon a frontier video foundation model (Veo). The system is optimized to support robot action conditioning and multi-view consistency, while integrating generative image-editing and multi-view completion to synthesize realistic variations of real-world scenes along multiple axes of generalization. We demonstrate that the system preserves the base capabilities of the video model to enable accurate simulation of scenes that have been edited to include novel interaction objects, novel visual backgrounds, and novel distractor objects. This fidelity enables accurately predicting the relative performance of different policies in both nominal and OOD conditions, determining the relative impact of different axes of generalization on policy performance, and performing red teaming of policies to expose behaviors that violate physical or semantic safety constraints. We validate these capabilities through 1600+ real-world evaluations of eight Gemini Robotics policy checkpoints and five tasks for a bimanual manipulator.",
+            "fuente": "http://arxiv.org/abs/2512.10675v2"
+        },
+        {
+            "fecha": "2026-12-20 15:53:15",
+            "tipo": "herramienta_github",
+            "tema": "open source robotics simulation framework",
+            "titulo": "PetoiCamp/OpenCat-Quadruped-Robot",
+            "lenguaje": "C++",
+            "resumen": "An open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are perfect for STEM, coding & robotics education, IoT robotics applications, AI-enhanced robotics application services, research, and DIY robotics kit development. ",
+            "fuente": "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot"
+        },
+        {
+            "fecha": "2026-12-20 15:53:15",
+            "tipo": "herramienta_github",
+            "tema": "open source robotics simulation framework",
+            "titulo": "mani-skill/ManiSkill",
+            "lenguaje": "Python",
+            "resumen": "Manipulation Skill Framework, an open source GPU parallelized robotics simulator and benchmark",
+            "fuente": "https://github.com/mani-skill/ManiSkill"
+        },
+        {
+            "fecha": "2026-12-20 15:53:15",
+            "tipo": "herramienta_github",
+            "tema": "open source robotics simulation framework",
+            "titulo": "PetoiCamp/OpenCatEsp32-Quadruped-Robot",
+            "lenguaje": "C++",
+            "resumen": "An ESP32-based open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are perfect for STEM, coding & robotics education, IoT robotics applications, AI-enhanced robotics application services, research, and DIY robotics kit development.",
+            "fuente": "https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot"
         }
     ]
 }

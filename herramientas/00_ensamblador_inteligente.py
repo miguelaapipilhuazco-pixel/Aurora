@@ -95,7 +95,7 @@ def ejecutar():
 
     for archivo in archivos_nuevos:
         ruta_origen = os.path.join(CARPETA_INCUBADORA, archivo)
-        with open(ruta_origen, "r", encoding="utf-8") as f:
+        with open(ruta_origen, "r", encoding="utf-8-sig") as f:
             codigo = f.read()
 
         valido, msg = validar_sintaxis(codigo)
