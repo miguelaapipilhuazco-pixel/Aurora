@@ -1,36 +1,70 @@
 ﻿import os
 import json
-import random
-from investigador import investigar_tecnologia, cargar_memoria
+import importlib.util
+from datetime import datetime
 
-TEMAS_BASE = [
-    "cloud automation AI agent",
-    "autonomous coding self-healing software",
-    "open source electronic circuit simulation python",
-    "local neural network optimization cpu",
-    "progressive web app dynamic interface generation",
-    "open source robotics simulation framework"
-]
+CARPETA_HERRAMIENTAS = "herramientas"
+CARPETA_PROYECTOS = "proyectos"
+BITACORA_SALUD = "memoria/bitacora_salud.json"
 
-def elegir_siguiente_tema():
-    memoria = cargar_memoria()
-    hallazgos = memoria.get("hallazgos", [])
+def cargar_y_ejecutar(nombre_id, ruta_archivo):
+    spec = importlib.util.spec_from_file_location(nombre_id, ruta_archivo)
+    modulo = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modulo)
+    if hasattr(modulo, "ejecutar"):
+        return modulo.ejecutar()
+    return "Sin funcion ejecutar()"
+
+def registrar_salud(reporte):
+    os.makedirs("memoria", exist_ok=True)
+    historial = []
+    if os.path.exists(BITACORA_SALUD):
+        with open(BITACORA_SALUD, "r", encoding="utf-8") as f:
+            historial = json.load(f)
+    historial.append(reporte)
+    with open(BITACORA_SALUD, "w", encoding="utf-8") as f:
+        json.dump(historial[-50:], f, indent=4, ensure_ascii=False)
+
+def ejecutar_ecosistema():
+    print("=== INICIANDO LATIDO GLOBAL DE AURORA Y SUS PROYECTOS ===")
+    os.makedirs(CARPETA_HERRAMIENTAS, exist_ok=True)
+    os.makedirs(CARPETA_PROYECTOS, exist_ok=True)
     
-    # Si ya tiene experiencia, 50% de probabilidad de mutar un tema basado en lo aprendido
-    if len(hallazgos) > 3 and random.random() > 0.5:
-        ultimo = random.choice(hallazgos[-5:])
-        palabras = [p for p in ultimo["titulo"].split() if len(p) > 5 and p.isalpha()]
-        if len(palabras) >= 2:
-            tema_mutado = f"{random.choice(palabras)} {random.choice(palabras)} open source"
-            print(f"[MUTACION DE CURIOSIDAD] Aurora genero un nuevo tema: '{tema_mutado}'")
-            return tema_mutado
+    reporte = {
+        "fecha": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "organos_aurora": [],
+        "proyectos_vivos": []
+    }
 
-    tema = random.choice(TEMAS_BASE)
-    print(f"[EXPLORACION BASE] Aurora selecciono: '{tema}'")
-    return tema
+    # 1. Ejecutar organos internos de Aurora
+    for archivo in sorted(os.listdir(CARPETA_HERRAMIENTAS)):
+        if archivo.endswith(".py") and not archivo.startswith("__"):
+            nombre = archivo[:-3]
+            ruta = os.path.join(CARPETA_HERRAMIENTAS, archivo)
+            print(f"\n[AURORA - ORGANO] {nombre}")
+            try:
+                res = cargar_y_ejecutar(f"organo_{nombre}", ruta)
+                print(f"  [OK] {res}")
+                reporte["organos_aurora"].append({"modulo": nombre, "estado": "activo", "detalle": str(res)})
+            except Exception as e:
+                print(f"  [ERROR] {e}")
+                reporte["organos_aurora"].append({"modulo": nombre, "estado": "requiere_parche", "error": str(e)})
+
+    # 2. Ejecutar el bucle de cada proyecto creado
+    for carpeta in sorted(os.listdir(CARPETA_PROYECTOS)):
+        ruta_latido = os.path.join(CARPETA_PROYECTOS, carpeta, "latido.py")
+        if os.path.isfile(ruta_latido):
+            print(f"\n[PROYECTO VIVO] {carpeta}")
+            try:
+                res = cargar_y_ejecutar(f"proyecto_{carpeta}", ruta_latido)
+                print(f"  [OK] {res}")
+                reporte["proyectos_vivos"].append({"proyecto": carpeta, "estado": "activo", "detalle": str(res)})
+            except Exception as e:
+                print(f"  [ERROR] {e}")
+                reporte["proyectos_vivos"].append({"proyecto": carpeta, "estado": "requiere_parche", "error": str(e)})
+
+    registrar_salud(reporte)
+    print("\n=== LATIDO GLOBAL COMPLETADO ===")
 
 if __name__ == "__main__":
-    print("=== INICIANDO LATIDO AUTONOMO DE AURORA ===")
-    tema_actual = elegir_siguiente_tema()
-    investigar_tecnologia(tema_actual, max_resultados=3)
-    print("=== LATIDO COMPLETADO. EN ESPERA DEL SIGUIENTE CICLO ===")
+    ejecutar_ecosistema()

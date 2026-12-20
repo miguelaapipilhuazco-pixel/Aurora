@@ -1,0 +1,13 @@
+[
+    {
+        "fecha": "2026-12-20 15:44:47",
+        "organos_aurora": [],
+        "proyectos_vivos": [
+            {
+                "proyecto": "laboratorio_semilla",
+                "estado": "activo",
+                "detalle": "Proyecto 'Laboratorio Semilla' activo (Ciclo #1)."
+            }
+        ]
+    }
+]
