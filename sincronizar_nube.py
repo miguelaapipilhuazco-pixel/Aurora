@@ -5,17 +5,17 @@ def sincronizar():
     fecha = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     mensaje = f"Aurora Memoria Update: {fecha}"
     
-    print("Subiendo memoria de Aurora a GitHub...")
+    print("Sincronizando con la memoria de Aurora en GitHub...")
     try:
         subprocess.run(["git", "add", "."], check=True)
         estado = subprocess.run(["git", "status", "--porcelain"], capture_output=True, text=True)
-        if not estado.stdout.strip():
-            print("Sin cambios nuevos en la memoria para subir.")
-            return
-            
-        subprocess.run(["git", "commit", "-m", mensaje], check=True)
+        if estado.stdout.strip():
+            subprocess.run(["git", "commit", "-m", mensaje], check=True)
+        
+        # Integra primero cualquier avance que Aurora haya hecho en la nube
+        subprocess.run(["git", "pull", "--rebase", "origin", "main"], check=True)
         subprocess.run(["git", "push", "-u", "origin", "main"], check=True)
-        print("Memoria sincronizada en la nube correctamente.")
+        print("Memoria y creaciones sincronizadas en la nube correctamente.")
     except subprocess.CalledProcessError as e:
         print(f"Error al sincronizar con GitHub: {e}")
 
