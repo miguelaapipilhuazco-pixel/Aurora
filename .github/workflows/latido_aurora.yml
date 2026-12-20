@@ -2,10 +2,8 @@
 
 on:
   schedule:
-    # Se ejecuta automaticamente cada 2 horas (bucle infinito en la nube)
     - cron: '0 */2 * * *'
   workflow_dispatch:
-    # Permite despertar a Aurora manualmente con un clic desde GitHub o tu celular
 
 permissions:
   contents: write
@@ -27,7 +25,7 @@ jobs:
         run: |
           pip install --upgrade pip
           pip install torch --index-url https://pytorch.org
-          pip install sentence-transformers arxiv requests networkx
+          pip install -r requirements.txt
 
       - name: Ejecutar ciclo autonomo de investigacion
         env:

@@ -1,0 +1,4 @@
+﻿sentence-transformers
+arxiv
+requests
+networkx
