@@ -16,7 +16,22 @@
   <data key="d0">paper</data>
   <data key="d1">http://arxiv.org/abs/2507.07671v1</data>
 </node>
+<node id="langgenius/dify">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/langgenius/dify</data>
+</node>
+<node id="droidrun/mobilerun">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/droidrun/mobilerun</data>
+</node>
+<node id="baserow/baserow">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/baserow/baserow</data>
+</node>
 <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"/>
 <edge source="cloud automation AI agent" target="Foundations of GenIR"/>
 <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems"/>
+<edge source="cloud automation AI agent" target="langgenius/dify"/>
+<edge source="cloud automation AI agent" target="droidrun/mobilerun"/>
+<edge source="cloud automation AI agent" target="baserow/baserow"/>
 </graph></graphml>

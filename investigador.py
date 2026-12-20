@@ -1,7 +1,7 @@
 ﻿import os
 import json
 import arxiv
-import requests
+import subprocess
 import networkx as nx
 from datetime import datetime
 from sentence_transformers import SentenceTransformer, util
@@ -18,13 +18,13 @@ def cargar_memoria():
     if os.path.exists(ARCHIVO_MEMORIA):
         with open(ARCHIVO_MEMORIA, "r", encoding="utf-8") as f:
             return json.load(f)
-    return {"proyecto": "Aurora", "version": "1.1-Fase1-Validada", "hallazgos": []}
+    return {"proyecto": "Aurora", "version": "1.2-Fase1-Completa", "hallazgos": []}
 
 def guardar_memoria(datos):
     with open(ARCHIVO_MEMORIA, "w", encoding="utf-8") as f:
         json.dump(datos, f, indent=4, ensure_ascii=False)
 
-def es_conocimiento_nuevo(texto, vectores_previos, umbral=0.75):
+def es_conocimiento_nuevo(texto, vectores_previos, umbral=0.78):
     if vectores_previos is None:
         return True
     vector_actual = modelo_neuronal.encode(texto, convert_to_tensor=True)
@@ -33,9 +33,9 @@ def es_conocimiento_nuevo(texto, vectores_previos, umbral=0.75):
 
 def investigar_tecnologia(tema_semilla, max_resultados=3):
     memoria = cargar_memoria()
-    memoria["version"] = "1.1-Fase1-Validada"
+    memoria["version"] = "1.2-Fase1-Completa"
     
-    hallazgos_previos = [h["resumen"] for h in memoria["hallazgos"]]
+    hallazgos_previos = [f"{h['titulo']} - {h['resumen']}" for h in memoria["hallazgos"]]
     vectores_previos = modelo_neuronal.encode(hallazgos_previos, convert_to_tensor=True) if hallazgos_previos else None
     
     grafo = nx.read_graphml(ARCHIVO_GRAFO) if os.path.exists(ARCHIVO_GRAFO) else nx.Graph()
@@ -57,14 +57,15 @@ def investigar_tecnologia(tema_semilla, max_resultados=3):
         titulo = resultado.title.replace("\n", " ")
         resumen = resultado.summary.replace("\n", " ")
         url = resultado.entry_id
+        texto_eval = f"{titulo} - {resumen}"
 
-        if es_conocimiento_nuevo(resumen, vectores_previos):
+        if es_conocimiento_nuevo(texto_eval, vectores_previos):
             memoria["hallazgos"].append({
                 "fecha": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
                 "tipo": "investigacion_cientifica",
                 "tema": tema_semilla,
                 "titulo": titulo,
-                "resumen": resumen[:350] + "...",
+                "resumen": resumen,
                 "fuente": url
             })
             grafo.add_node(titulo, tipo="paper", url=url)
@@ -74,25 +75,21 @@ def investigar_tecnologia(tema_semilla, max_resultados=3):
         else:
             print(f"  [OMITIDO - YA CONOCIDO] {titulo[:55]}...")
 
-    # FUENTE 2: Herramientas y Programas Open Source (GitHub API oficial)
+    # FUENTE 2: Herramientas y Programas Open Source (via GitHub CLI autenticado)
     print(f"\n[2/2] Buscando programas y herramientas en la nube en GitHub sobre: '{tema_semilla}'...")
-    url_gh = "https://github.com"
-    parametros = {
-        "q": tema_semilla,
-        "sort": "stars",
-        "order": "desc",
-        "per_page": max_resultados
-    }
-    respuesta = requests.get(url_gh, params=parametros, headers={"Accept": "application/vnd.github.v3+json"})
+    query_codificada = tema_semilla.replace(" ", "+")
+    endpoint = f"search/repositories?q={query_codificada}&sort=stars&order=desc&per_page={max_resultados}"
     
-    if respuesta.status_code == 200:
-        repos = respuesta.json().get("items", [])
+    proceso = subprocess.run(["gh", "api", endpoint], capture_output=True, text=True, encoding="utf-8")
+    
+    if proceso.returncode == 0:
+        repos = json.loads(proceso.stdout).get("items", [])
         for repo in repos:
             nombre = repo["full_name"]
             desc = repo["description"] or "Sin descripcion"
             url = repo["html_url"]
             lenguaje = repo["language"] or "Varios"
-            texto_eval = f"{nombre}: {desc} ({lenguaje})"
+            texto_eval = f"{nombre} - {desc}"
 
             if es_conocimiento_nuevo(texto_eval, vectores_previos):
                 memoria["hallazgos"].append({
@@ -111,7 +108,7 @@ def investigar_tecnologia(tema_semilla, max_resultados=3):
             else:
                 print(f"  [OMITIDO - YA CONOCIDO] {nombre}")
     else:
-        print(f"  [AVISO] GitHub API respondio con codigo {respuesta.status_code}")
+        print(f"  [AVISO] Error al consultar GitHub CLI: {proceso.stderr}")
 
     guardar_memoria(memoria)
     nx.write_graphml(grafo, ARCHIVO_GRAFO)

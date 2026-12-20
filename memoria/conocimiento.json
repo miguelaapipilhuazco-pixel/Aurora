@@ -1,6 +1,6 @@
 {
     "proyecto": "Aurora",
-    "version": "1.1-Fase1-Validada",
+    "version": "1.2-Fase1-Completa",
     "hallazgos": [
         {
             "fecha": "2026-12-20 15:27:33",
@@ -33,6 +33,33 @@
             "titulo": "Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems",
             "resumen": "Modern edge-cloud systems face challenges in efficiently scaling resources to handle dynamic and unpredictable workloads. Traditional scaling approaches typically rely on static thresholds and predefined rules, which are often inadequate for optimizing resource utilization and maintaining performance in distributed and dynamic environments. This in...",
             "fuente": "http://arxiv.org/abs/2507.07671v1"
+        },
+        {
+            "fecha": "2026-12-20 15:31:18",
+            "tipo": "herramienta_github",
+            "tema": "cloud automation AI agent",
+            "titulo": "langgenius/dify",
+            "lenguaje": "Python",
+            "resumen": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+            "fuente": "https://github.com/langgenius/dify"
+        },
+        {
+            "fecha": "2026-12-20 15:31:18",
+            "tipo": "herramienta_github",
+            "tema": "cloud automation AI agent",
+            "titulo": "droidrun/mobilerun",
+            "lenguaje": "Python",
+            "resumen": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate workflows across cloud phone fleets. Run mobile tests and phone benchmarks, and let AI agents control phones. 🤖",
+            "fuente": "https://github.com/droidrun/mobilerun"
+        },
+        {
+            "fecha": "2026-12-20 15:31:18",
+            "tipo": "herramienta_github",
+            "tema": "cloud automation AI agent",
+            "titulo": "baserow/baserow",
+            "lenguaje": "Python",
+            "resumen": "Build databases, automations, apps & agents with AI — no code.  Open source platform available on cloud and self-hosted. GDPR, HIPAA, SOC 2 compliant. Best Airtable alternative.",
+            "fuente": "https://github.com/baserow/baserow"
         }
     ]
 }
