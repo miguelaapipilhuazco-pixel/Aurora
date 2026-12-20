@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="url" attr.type="string"/>
+<key id="d0" for="node" attr.name="tipo" attr.type="string"/>
+<graph edgedefault="undirected"><node id="autonomous AI agents open source tools">
+  <data key="d0">tema_semilla</data>
+</node>
+<node id="Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images">
+  <data key="d0">hallazgo</data>
+  <data key="d1">http://arxiv.org/abs/2612.29443v1</data>
+</node>
+<node id="DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language">
+  <data key="d0">hallazgo</data>
+  <data key="d1">http://arxiv.org/abs/2612.29442v1</data>
+</node>
+<node id="The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets">
+  <data key="d0">hallazgo</data>
+  <data key="d1">http://arxiv.org/abs/2612.29439v1</data>
+</node>
+<node id="Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3&lt;z&lt;9$">
+  <data key="d0">hallazgo</data>
+  <data key="d1">http://arxiv.org/abs/2612.29432v1</data>
+</node>
+<node id="The Causal Geometry of Pairs of Spacelike Strings">
+  <data key="d0">hallazgo</data>
+  <data key="d1">http://arxiv.org/abs/2612.29431v1</data>
+</node>
+<edge source="autonomous AI agents open source tools" target="Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images"/>
+<edge source="autonomous AI agents open source tools" target="DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language"/>
+<edge source="autonomous AI agents open source tools" target="The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets"/>
+<edge source="autonomous AI agents open source tools" target="Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3&lt;z&lt;9$"/>
+<edge source="autonomous AI agents open source tools" target="The Causal Geometry of Pairs of Spacelike Strings"/>
+</graph></graphml>
