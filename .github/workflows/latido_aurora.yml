@@ -1,0 +1,43 @@
+﻿name: Latido Vital de Aurora
+
+on:
+  schedule:
+    # Se ejecuta automaticamente cada 2 horas (bucle infinito en la nube)
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+    # Permite despertar a Aurora manualmente con un clic desde GitHub o tu celular
+
+permissions:
+  contents: write
+
+jobs:
+  investigar_y_evolucionar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar memoria actual de Aurora
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Instalar motores neuronales de Aurora
+        run: |
+          pip install --upgrade pip
+          pip install torch --index-url https://pytorch.org
+          pip install sentence-transformers arxiv requests networkx
+
+      - name: Ejecutar ciclo autonomo de investigacion
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python bucle_vital.py
+
+      - name: Guardar nueva memoria en el repositorio
+        run: |
+          git config --global user.name "Aurora AI"
+          git config --global user.email "aurora-bot@https://github.com"
+          git add memoria/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Latido Autonomo de Aurora" && git push)
