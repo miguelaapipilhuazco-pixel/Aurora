@@ -24,8 +24,7 @@ jobs:
       - name: Instalar motores neuronales de Aurora
         run: |
           python -m pip install --upgrade pip
-          pip install torch --index-url https://pytorch.org
-          pip install -r requirements.txt
+          pip install --extra-index-url https://pytorch.org -r requirements.txt
 
       - name: Ejecutar ciclo autonomo de investigacion
         env:
