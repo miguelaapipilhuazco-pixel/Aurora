@@ -1,41 +1,30 @@
 {
     "proyecto": "Aurora",
-    "version": "1.0-Fase1",
+    "version": "1.1-Fase1-Validada",
     "hallazgos": [
         {
-            "fecha": "2026-12-20 15:17:11",
-            "tema": "autonomous AI agents open source tools",
-            "titulo": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
-            "resumen": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS dataset and benchmark, curated from inte...",
-            "fuente": "http://arxiv.org/abs/2612.29443v1"
+            "fecha": "2026-12-20 15:27:33",
+            "tipo": "investigacion_cientifica",
+            "tema": "cloud automation AI agent",
+            "titulo": "An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services",
+            "resumen": "This article presents the design of an open-API-based explainable AI (XAI) service to provide feature contribution explanations for cloud AI services. Cloud AI services are widely used to develop domain-specific applications with precise learning metrics. However, the underlying cloud AI services remain opaque on how the model produces the predicti...",
+            "fuente": "http://arxiv.org/abs/2411.03376v1"
         },
         {
-            "fecha": "2026-12-20 15:17:11",
-            "tema": "autonomous AI agents open source tools",
-            "titulo": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
-            "resumen": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes require separating ego and participant motion, preserving traffic interactions, and keeping motion plausible beyond the camera view. We therefore introduce DriveMirro...",
-            "fuente": "http://arxiv.org/abs/2612.29442v1"
+            "fecha": "2026-12-20 15:27:33",
+            "tipo": "investigacion_cientifica",
+            "tema": "cloud automation AI agent",
+            "titulo": "Foundations of GenIR",
+            "resumen": "The chapter discusses the foundational impact of modern generative AI models on information access (IA) systems. In contrast to traditional AI, the large-scale training and superior data modeling of generative AI models enable them to produce high-quality, human-like responses, which brings brand new opportunities for the development of IA paradigm...",
+            "fuente": "http://arxiv.org/abs/2501.02842v1"
         },
         {
-            "fecha": "2026-12-20 15:17:11",
-            "tema": "autonomous AI agents open source tools",
-            "titulo": "The Roasting Marshmallows Program with IGRINS on Gemini South VII: A New Avenue for Probing Na in Ultra-hot Exoplanets",
-            "resumen": "Characterisations of sodium (Na) in exoplanets are nearly synonymous with transit spectroscopy of the 589\\,nm doublet. Meanwhile in thermal emission, the lower planet-to-star flux contrast in the optical makes the doublet challenging to probe. At higher temperatures, however, additional atomic transitions become accessible in the near-infrared where the flux contrast is more favourable. To investi...",
-            "fuente": "http://arxiv.org/abs/2612.29439v1"
-        },
-        {
-            "fecha": "2026-12-20 15:17:11",
-            "tema": "autonomous AI agents open source tools",
-            "titulo": "Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$",
-            "resumen": "JWST has extended black hole demographics at $z>3$ to faint broad-line AGN, but these samples are dominated by little red dots (LRDs), whose nature remains debated. How common are more typical broad-line AGN, and how does each population evolve? We present 105 broad-line AGN at $z>3.1$ from RUBIES. Combining its simple targeting function with injection-recovery tests, we measure completeness-corre...",
-            "fuente": "http://arxiv.org/abs/2612.29432v1"
-        },
-        {
-            "fecha": "2026-12-20 15:17:11",
-            "tema": "autonomous AI agents open source tools",
-            "titulo": "The Causal Geometry of Pairs of Spacelike Strings",
-            "resumen": "Two disjoint spacelike strings in Minkowski spacetime are causally incomparable if each meets the causal past of the other. We prove that incomparability persists under small perturbations of the endpoints and directions if and only if the differences $q-p$ between points $p$ on the first string and $q$ on the second include both a future-directed and a past-directed timelike vector. These pairs f...",
-            "fuente": "http://arxiv.org/abs/2612.29431v1"
+            "fecha": "2026-12-20 15:27:33",
+            "tipo": "investigacion_cientifica",
+            "tema": "cloud automation AI agent",
+            "titulo": "Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems",
+            "resumen": "Modern edge-cloud systems face challenges in efficiently scaling resources to handle dynamic and unpredictable workloads. Traditional scaling approaches typically rely on static thresholds and predefined rules, which are often inadequate for optimizing resource utilization and maintaining performance in distributed and dynamic environments. This in...",
+            "fuente": "http://arxiv.org/abs/2507.07671v1"
         }
     ]
 }
