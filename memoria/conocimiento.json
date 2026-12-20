@@ -25,6 +25,14 @@
             "titulo": "Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems",
             "resumen": "Modern edge-cloud systems face challenges in efficiently scaling resources to handle dynamic and unpredictable workloads. Traditional scaling approaches typically rely on static thresholds and predefined rules, which are often inadequate for optimizing resource utilization and maintaining performance in distributed and dynamic environments. This in...",
             "fuente": "http://arxiv.org/abs/2507.07671v1"
+        },
+        {
+            "fecha": "2026-12-20 15:27:47",
+            "tipo": "investigacion_cientifica",
+            "tema": "cloud automation AI agent",
+            "titulo": "Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems",
+            "resumen": "Modern edge-cloud systems face challenges in efficiently scaling resources to handle dynamic and unpredictable workloads. Traditional scaling approaches typically rely on static thresholds and predefined rules, which are often inadequate for optimizing resource utilization and maintaining performance in distributed and dynamic environments. This in...",
+            "fuente": "http://arxiv.org/abs/2507.07671v1"
         }
     ]
 }
