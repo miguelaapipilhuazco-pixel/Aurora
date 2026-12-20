@@ -28,10 +28,33 @@
   <data key="d0">herramienta</data>
   <data key="d1">https://github.com/baserow/baserow</data>
 </node>
+<node id="local neural network optimization cpu">
+  <data key="d0">tema_semilla</data>
+</node>
+<node id="Predicting concentration levels of air pollutants by transfer learning and recurrent neural network">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2502.01654v1</data>
+</node>
+<node id="Masked Conditional Neural Networks for Audio Classification">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/1803.02421v2</data>
+</node>
+<node id="Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2206.13211v2</data>
+</node>
+<node id="AnasOujja/LocalAI">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/AnasOujja/LocalAI</data>
+</node>
 <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"/>
 <edge source="cloud automation AI agent" target="Foundations of GenIR"/>
 <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems"/>
 <edge source="cloud automation AI agent" target="langgenius/dify"/>
 <edge source="cloud automation AI agent" target="droidrun/mobilerun"/>
 <edge source="cloud automation AI agent" target="baserow/baserow"/>
+<edge source="local neural network optimization cpu" target="Predicting concentration levels of air pollutants by transfer learning and recurrent neural network"/>
+<edge source="local neural network optimization cpu" target="Masked Conditional Neural Networks for Audio Classification"/>
+<edge source="local neural network optimization cpu" target="Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set"/>
+<edge source="local neural network optimization cpu" target="AnasOujja/LocalAI"/>
 </graph></graphml>

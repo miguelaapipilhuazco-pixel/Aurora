@@ -60,6 +60,39 @@
             "lenguaje": "Python",
             "resumen": "Build databases, automations, apps & agents with AI — no code.  Open source platform available on cloud and self-hosted. GDPR, HIPAA, SOC 2 compliant. Best Airtable alternative.",
             "fuente": "https://github.com/baserow/baserow"
+        },
+        {
+            "fecha": "2026-12-20 21:40:54",
+            "tipo": "investigacion_cientifica",
+            "tema": "local neural network optimization cpu",
+            "titulo": "Predicting concentration levels of air pollutants by transfer learning and recurrent neural network",
+            "resumen": "Air pollution (AP) poses a great threat to human health, and people are paying more attention than ever to its prediction. Accurate prediction of AP helps people to plan for their outdoor activities and aids protecting human health. In this paper, long-short term memory (LSTM) recurrent neural networks (RNNs) have been used to predict the future concentration of air pollutants (APS) in Macau. Additionally, meteorological data and data on the concentration of APS have been utilized. Moreover, in Macau, some air quality monitoring stations (AQMSs) have less observed data in quantity, and, at the same time, some AQMSs recorded less observed data of certain types of APS. Therefore, the transfer learning and pre-trained neural networks have been employed to assist AQMSs with less observed data to build a neural network with high prediction accuracy. The experimental sample covers a period longer than 12-year and includes daily measurements from several APS as well as other more classical meteorological values. Records from five stations, four out of them are AQMSs and the remaining one is an automatic weather station, have been prepared from the aforesaid period and eventually underwent to computational intelligence techniques to build and extract a prediction knowledge-based system. As shown by experimentation, LSTM RNNs initialized with transfer learning methods have higher prediction accuracy; it incurred shorter training time than randomly initialized recurrent neural networks.",
+            "fuente": "http://arxiv.org/abs/2502.01654v1"
+        },
+        {
+            "fecha": "2026-12-20 21:40:54",
+            "tipo": "investigacion_cientifica",
+            "tema": "local neural network optimization cpu",
+            "titulo": "Masked Conditional Neural Networks for Audio Classification",
+            "resumen": "We present the ConditionaL Neural Network (CLNN) and the Masked ConditionaL Neural Network (MCLNN) designed for temporal signal recognition. The CLNN takes into consideration the temporal nature of the sound signal and the MCLNN extends upon the CLNN through a binary mask to preserve the spatial locality of the features and allows an automated exploration of the features combination analogous to hand-crafting the most relevant features for the recognition task. MCLNN has achieved competitive recognition accuracies on the GTZAN and the ISMIR2004 music datasets that surpass several state-of-the-art neural network based architectures and hand-crafted methods applied on both datasets.",
+            "fuente": "http://arxiv.org/abs/1803.02421v2"
+        },
+        {
+            "fecha": "2026-12-20 21:40:54",
+            "tipo": "investigacion_cientifica",
+            "tema": "local neural network optimization cpu",
+            "titulo": "Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set",
+            "resumen": "The recent work ``Combinatorial Optimization with Physics-Inspired Graph Neural Networks'' [Nat Mach Intell 4 (2022) 367] introduces a physics-inspired unsupervised Graph Neural Network (GNN) to solve combinatorial optimization problems on sparse graphs. To test the performances of these GNNs, the authors of the work show numerical results for two fundamental problems: maximum cut and maximum independent set (MIS). They conclude that \"the graph neural network optimizer performs on par or outperforms existing solvers, with the ability to scale beyond the state of the art to problems with millions of variables.\"   In this comment, we show that a simple greedy algorithm, running in almost linear time, can find solutions for the MIS problem of much better quality than the GNN. The greedy algorithm is faster by a factor of $10^4$ with respect to the GNN for problems with a million variables. We do not see any good reason for solving the MIS with these GNN, as well as for using a sledgehammer to crack nuts.   In general, many claims of superiority of neural networks in solving combinatorial problems are at risk of being not solid enough, since we lack standard benchmarks based on really hard problems. We propose one of such hard benchmarks, and we hope to see future neural network optimizers tested on these problems before any claim of superiority is made.",
+            "fuente": "http://arxiv.org/abs/2206.13211v2"
+        },
+        {
+            "fecha": "2026-12-20 21:40:55",
+            "tipo": "herramienta_github",
+            "tema": "local neural network optimization cpu",
+            "titulo": "AnasOujja/LocalAI",
+            "lenguaje": "Python",
+            "resumen": "A PyTorch training system that streams neural-network layers and optimizer state between disk and RAM, allowing models larger than available memory to be trained on CPU.",
+            "fuente": "https://github.com/AnasOujja/LocalAI"
         }
     ]
 }
