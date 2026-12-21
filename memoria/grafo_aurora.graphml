@@ -74,6 +74,25 @@
   <data key="d0">herramienta</data>
   <data key="d1">https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot</data>
 </node>
+<node id="open source electronic circuit simulation python">
+  <data key="d0">tema_semilla</data>
+</node>
+<node id="FairHealth: An Open-Source Python Library for Trustworthy Healthcare AI in Low-Resource Settings">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2605.08198v1</data>
+</node>
+<node id="ePython: An implementation of Python for the many-core Epiphany coprocessor">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2010.14827v1</data>
+</node>
+<node id="Social Network Analysis: From Graph Theory to Applications with Python">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2102.10014v1</data>
+</node>
+<node id="wachin/AI-Powered-Electronics-Design-Platform">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/wachin/AI-Powered-Electronics-Design-Platform</data>
+</node>
 <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"/>
 <edge source="cloud automation AI agent" target="Foundations of GenIR"/>
 <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems"/>
@@ -90,4 +109,8 @@
 <edge source="open source robotics simulation framework" target="PetoiCamp/OpenCat-Quadruped-Robot"/>
 <edge source="open source robotics simulation framework" target="mani-skill/ManiSkill"/>
 <edge source="open source robotics simulation framework" target="PetoiCamp/OpenCatEsp32-Quadruped-Robot"/>
+<edge source="open source electronic circuit simulation python" target="FairHealth: An Open-Source Python Library for Trustworthy Healthcare AI in Low-Resource Settings"/>
+<edge source="open source electronic circuit simulation python" target="ePython: An implementation of Python for the many-core Epiphany coprocessor"/>
+<edge source="open source electronic circuit simulation python" target="Social Network Analysis: From Graph Theory to Applications with Python"/>
+<edge source="open source electronic circuit simulation python" target="wachin/AI-Powered-Electronics-Design-Platform"/>
 </graph></graphml>

@@ -144,6 +144,39 @@
             "lenguaje": "C++",
             "resumen": "An ESP32-based open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are perfect for STEM, coding & robotics education, IoT robotics applications, AI-enhanced robotics application services, research, and DIY robotics kit development.",
             "fuente": "https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot"
+        },
+        {
+            "fecha": "2026-12-21 00:53:39",
+            "tipo": "investigacion_cientifica",
+            "tema": "open source electronic circuit simulation python",
+            "titulo": "FairHealth: An Open-Source Python Library for Trustworthy Healthcare AI in Low-Resource Settings",
+            "resumen": "We present FairHealth, an open-source Python library that provides a unified, modular framework for trustworthy machine learning in healthcare applications, with particular focus on low-resource and low-income country (LMIC) settings such as Bangladesh. FairHealth addresses four critical gaps in existing healthcare AI toolkits: (1) the absence of integrated fairness auditing for biosignals and clinical tabular data; (2) the lack of privacy-preserving federated learning tools compatible with standard ML workflows; (3) missing explainability tools tailored for low-bandwidth clinical decision support; and (4) no existing toolkit covering Global South healthcare datasets. Built from five peer-reviewed research contributions, FairHealth provides six modules covering federated learning with homomorphic encryption (fairhealth.federated), intersectional fairness metrics (fairhealth.fairness), hybrid fuzzy-SHAP explainability (fairhealth.explain), multilingual dengue triage (fairhealth.lowresource), equitable disaster aid allocation (fairhealth.equity), and public dataset loaders (fairhealth.datasets). All datasets used are publicly available without institutional data use agreements. FairHealth is installable via pip install fairhealth(PyPI: pypi.org/project/fairhealth/) and available at https://github.com/Farjana-Yesmin/fairhealth.",
+            "fuente": "http://arxiv.org/abs/2605.08198v1"
+        },
+        {
+            "fecha": "2026-12-21 00:53:39",
+            "tipo": "investigacion_cientifica",
+            "tema": "open source electronic circuit simulation python",
+            "titulo": "ePython: An implementation of Python for the many-core Epiphany coprocessor",
+            "resumen": "The Epiphany is a many-core, low power, low on-chip memory architecture and one can very cheaply gain access to a number of parallel cores which is beneficial for HPC education and prototyping. The very low power nature of these architectures also means that there is potential for their use in future HPC machines, however there is a high barrier to entry in programming them due to the associated complexities and immaturity of supporting tools.   In this paper we present our work on ePython, a subset of Python for the Epiphany and similar many-core co-processors. Due to the limited on-chip memory per core we have developed a new Python interpreter and this, combined with additional support for parallelism, has meant that novices can take advantage of Python to very quickly write parallel codes on the Epiphany and explore concepts of HPC using a smaller scale parallel machine. The high level nature of Python opens up new possibilities on the Epiphany, we examine a computationally intensive Gauss-Seidel code from the programmability and performance perspective, discuss running Python hybrid on both the host CPU and Epiphany, and interoperability between a full Python interpreter on the CPU and ePython on the Epiphany. The result of this work is support for developing Python on the Epiphany, which can be applied to other similar architectures, that the community have already started to adopt and use to explore concepts of parallelism and HPC.",
+            "fuente": "http://arxiv.org/abs/2010.14827v1"
+        },
+        {
+            "fecha": "2026-12-21 00:53:39",
+            "tipo": "investigacion_cientifica",
+            "tema": "open source electronic circuit simulation python",
+            "titulo": "Social Network Analysis: From Graph Theory to Applications with Python",
+            "resumen": "Social network analysis is the process of investigating social structures through the use of networks and graph theory. It combines a variety of techniques for analyzing the structure of social networks as well as theories that aim at explaining the underlying dynamics and patterns observed in these structures. It is an inherently interdisciplinary field which originally emerged from the fields of social psychology, statistics and graph theory. This talk will covers the theory of social network analysis, with a short introduction to graph theory and information spread. Then we will deep dive into Python code with NetworkX to get a better understanding of the network components, followed-up by constructing and implying social networks from real Pandas and textual datasets. Finally we will go over code examples of practical use-cases such as visualization with matplotlib, social-centrality analysis and influence maximization for information spread.",
+            "fuente": "http://arxiv.org/abs/2102.10014v1"
+        },
+        {
+            "fecha": "2026-12-21 00:53:39",
+            "tipo": "herramienta_github",
+            "tema": "open source electronic circuit simulation python",
+            "titulo": "wachin/AI-Powered-Electronics-Design-Platform",
+            "lenguaje": "Python",
+            "resumen": "AI-powered electronics design platform: natural language → Circuit IR → ERC validation → SPICE simulation → KiCad schematic/PCB → FreeRouting auto-router → manufacturing files (Gerber/BOM). Built with open-source EDA tools (KiCad, ngspice, FreeRouting, JLCParts).",
+            "fuente": "https://github.com/wachin/AI-Powered-Electronics-Design-Platform"
         }
     ]
 }
