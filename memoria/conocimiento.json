@@ -177,6 +177,33 @@
             "lenguaje": "Python",
             "resumen": "AI-powered electronics design platform: natural language → Circuit IR → ERC validation → SPICE simulation → KiCad schematic/PCB → FreeRouting auto-router → manufacturing files (Gerber/BOM). Built with open-source EDA tools (KiCad, ngspice, FreeRouting, JLCParts).",
             "fuente": "https://github.com/wachin/AI-Powered-Electronics-Design-Platform"
+        },
+        {
+            "fecha": "2026-12-21 08:11:41",
+            "tipo": "herramienta_github",
+            "tema": "Python Python open source",
+            "titulo": "tensorflow/tensorflow",
+            "lenguaje": "C++",
+            "resumen": "An Open Source Machine Learning Framework for Everyone",
+            "fuente": "https://github.com/tensorflow/tensorflow"
+        },
+        {
+            "fecha": "2026-12-21 08:11:41",
+            "tipo": "herramienta_github",
+            "tema": "Python Python open source",
+            "titulo": "521xueweihan/HelloGitHub",
+            "lenguaje": "Python",
+            "resumen": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
+            "fuente": "https://github.com/521xueweihan/HelloGitHub"
+        },
+        {
+            "fecha": "2026-12-21 08:11:41",
+            "tipo": "herramienta_github",
+            "tema": "Python Python open source",
+            "titulo": "Shubhamsaboo/awesome-llm-apps",
+            "lenguaje": "Python",
+            "resumen": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+            "fuente": "https://github.com/Shubhamsaboo/awesome-llm-apps"
         }
     ]
 }

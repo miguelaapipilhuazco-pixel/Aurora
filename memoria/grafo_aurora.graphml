@@ -93,6 +93,21 @@
   <data key="d0">herramienta</data>
   <data key="d1">https://github.com/wachin/AI-Powered-Electronics-Design-Platform</data>
 </node>
+<node id="Python Python open source">
+  <data key="d0">tema_semilla</data>
+</node>
+<node id="tensorflow/tensorflow">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/tensorflow/tensorflow</data>
+</node>
+<node id="521xueweihan/HelloGitHub">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/521xueweihan/HelloGitHub</data>
+</node>
+<node id="Shubhamsaboo/awesome-llm-apps">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/Shubhamsaboo/awesome-llm-apps</data>
+</node>
 <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"/>
 <edge source="cloud automation AI agent" target="Foundations of GenIR"/>
 <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems"/>
@@ -113,4 +128,7 @@
 <edge source="open source electronic circuit simulation python" target="ePython: An implementation of Python for the many-core Epiphany coprocessor"/>
 <edge source="open source electronic circuit simulation python" target="Social Network Analysis: From Graph Theory to Applications with Python"/>
 <edge source="open source electronic circuit simulation python" target="wachin/AI-Powered-Electronics-Design-Platform"/>
+<edge source="Python Python open source" target="tensorflow/tensorflow"/>
+<edge source="Python Python open source" target="521xueweihan/HelloGitHub"/>
+<edge source="Python Python open source" target="Shubhamsaboo/awesome-llm-apps"/>
 </graph></graphml>
