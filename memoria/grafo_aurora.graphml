@@ -123,6 +123,29 @@
   <data key="d0">paper</data>
   <data key="d1">http://arxiv.org/abs/1202.2427v1</data>
 </node>
+<node id="Progressive Language open source">
+  <data key="d0">tema_semilla</data>
+</node>
+<node id="MameLoshnLM: Yiddish Language Model and Evaluation Benchmark">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2608.05850v2</data>
+</node>
+<node id="LangFair: A Python Package for Assessing Bias and Fairness in Large Language Model Use Cases">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2501.03112v1</data>
+</node>
+<node id="jettbrains/-L-">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/jettbrains/-L-</data>
+</node>
+<node id="RainBowLuoCS/OpenOmni">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/RainBowLuoCS/OpenOmni</data>
+</node>
+<node id="dmux/OpenArchFlow">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/dmux/OpenArchFlow</data>
+</node>
 <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"/>
 <edge source="cloud automation AI agent" target="Foundations of GenIR"/>
 <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems"/>
@@ -149,4 +172,9 @@
 <edge source="progressive web app dynamic interface generation" target="Progressive Generation of Long Text with Pretrained Language Models"/>
 <edge source="progressive web app dynamic interface generation" target="Fragment-Based Test Generation For Web Apps"/>
 <edge source="progressive web app dynamic interface generation" target="Autonomic html interface generator for web applications"/>
+<edge source="Progressive Language open source" target="MameLoshnLM: Yiddish Language Model and Evaluation Benchmark"/>
+<edge source="Progressive Language open source" target="LangFair: A Python Package for Assessing Bias and Fairness in Large Language Model Use Cases"/>
+<edge source="Progressive Language open source" target="jettbrains/-L-"/>
+<edge source="Progressive Language open source" target="RainBowLuoCS/OpenOmni"/>
+<edge source="Progressive Language open source" target="dmux/OpenArchFlow"/>
 </graph></graphml>
