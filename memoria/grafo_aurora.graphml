@@ -108,6 +108,21 @@
   <data key="d0">herramienta</data>
   <data key="d1">https://github.com/Shubhamsaboo/awesome-llm-apps</data>
 </node>
+<node id="progressive web app dynamic interface generation">
+  <data key="d0">tema_semilla</data>
+</node>
+<node id="Progressive Generation of Long Text with Pretrained Language Models">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2006.15720v2</data>
+</node>
+<node id="Fragment-Based Test Generation For Web Apps">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2110.14043v2</data>
+</node>
+<node id="Autonomic html interface generator for web applications">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/1202.2427v1</data>
+</node>
 <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"/>
 <edge source="cloud automation AI agent" target="Foundations of GenIR"/>
 <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems"/>
@@ -131,4 +146,7 @@
 <edge source="Python Python open source" target="tensorflow/tensorflow"/>
 <edge source="Python Python open source" target="521xueweihan/HelloGitHub"/>
 <edge source="Python Python open source" target="Shubhamsaboo/awesome-llm-apps"/>
+<edge source="progressive web app dynamic interface generation" target="Progressive Generation of Long Text with Pretrained Language Models"/>
+<edge source="progressive web app dynamic interface generation" target="Fragment-Based Test Generation For Web Apps"/>
+<edge source="progressive web app dynamic interface generation" target="Autonomic html interface generator for web applications"/>
 </graph></graphml>
