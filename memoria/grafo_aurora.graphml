@@ -146,6 +146,21 @@
   <data key="d0">herramienta</data>
   <data key="d1">https://github.com/dmux/OpenArchFlow</data>
 </node>
+<node id="Fairness Python open source">
+  <data key="d0">tema_semilla</data>
+</node>
+<node id="zszszszsz/.config">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/zszszszsz/.config</data>
+</node>
+<node id="thu-coai/cotk">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/thu-coai/cotk</data>
+</node>
+<node id="akashaero/Intrinsic-Value-Calculator">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/akashaero/Intrinsic-Value-Calculator</data>
+</node>
 <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"/>
 <edge source="cloud automation AI agent" target="Foundations of GenIR"/>
 <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems"/>
@@ -177,4 +192,7 @@
 <edge source="Progressive Language open source" target="jettbrains/-L-"/>
 <edge source="Progressive Language open source" target="RainBowLuoCS/OpenOmni"/>
 <edge source="Progressive Language open source" target="dmux/OpenArchFlow"/>
+<edge source="Fairness Python open source" target="zszszszsz/.config"/>
+<edge source="Fairness Python open source" target="thu-coai/cotk"/>
+<edge source="Fairness Python open source" target="akashaero/Intrinsic-Value-Calculator"/>
 </graph></graphml>
