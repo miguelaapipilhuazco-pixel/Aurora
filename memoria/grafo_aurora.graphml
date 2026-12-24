@@ -161,6 +161,33 @@
   <data key="d0">herramienta</data>
   <data key="d1">https://github.com/akashaero/Intrinsic-Value-Calculator</data>
 </node>
+<node id="autonomous coding self-healing software">
+  <data key="d0">tema_semilla</data>
+</node>
+<node id="Developers Perception of Peer Code Review in Research Software Development">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2109.10971v1</data>
+</node>
+<node id="Adaptive Immunity for Software: Towards Autonomous Self-healing Systems">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2101.02534v1</data>
+</node>
+<node id="Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/1911.04016v2</data>
+</node>
+<node id="chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020</data>
+</node>
+<node id="rust-spielberg/G.L.A.S.S">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/rust-spielberg/G.L.A.S.S</data>
+</node>
+<node id="ArtemisAI/SWE-Squad">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/ArtemisAI/SWE-Squad</data>
+</node>
 <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"/>
 <edge source="cloud automation AI agent" target="Foundations of GenIR"/>
 <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems"/>
@@ -195,4 +222,10 @@
 <edge source="Fairness Python open source" target="zszszszsz/.config"/>
 <edge source="Fairness Python open source" target="thu-coai/cotk"/>
 <edge source="Fairness Python open source" target="akashaero/Intrinsic-Value-Calculator"/>
+<edge source="autonomous coding self-healing software" target="Developers Perception of Peer Code Review in Research Software Development"/>
+<edge source="autonomous coding self-healing software" target="Adaptive Immunity for Software: Towards Autonomous Self-healing Systems"/>
+<edge source="autonomous coding self-healing software" target="Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society"/>
+<edge source="autonomous coding self-healing software" target="chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020"/>
+<edge source="autonomous coding self-healing software" target="rust-spielberg/G.L.A.S.S"/>
+<edge source="autonomous coding self-healing software" target="ArtemisAI/SWE-Squad"/>
 </graph></graphml>
