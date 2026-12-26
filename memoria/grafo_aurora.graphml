@@ -188,6 +188,33 @@
   <data key="d0">herramienta</data>
   <data key="d1">https://github.com/ArtemisAI/SWE-Squad</data>
 </node>
+<node id="Emerging Software open source">
+  <data key="d0">tema_semilla</data>
+</node>
+<node id="BotHawk: An Approach for Bots Detection in Open Source Software Projects">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2307.13386v1</data>
+</node>
+<node id="Open Source Software Development Challenges: A Systematic Literature Review on GitHub">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2003.10750v3</data>
+</node>
+<node id="Bug shallowness in open-source, Macintosh software">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/cs/0407051v2</data>
+</node>
+<node id="sanusanth/c-basic-programs">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/sanusanth/c-basic-programs</data>
+</node>
+<node id="techjarves/techjarves">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/techjarves/techjarves</data>
+</node>
+<node id="dnif-archive/docker-snort">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/dnif-archive/docker-snort</data>
+</node>
 <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"/>
 <edge source="cloud automation AI agent" target="Foundations of GenIR"/>
 <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems"/>
@@ -228,4 +255,10 @@
 <edge source="autonomous coding self-healing software" target="chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020"/>
 <edge source="autonomous coding self-healing software" target="rust-spielberg/G.L.A.S.S"/>
 <edge source="autonomous coding self-healing software" target="ArtemisAI/SWE-Squad"/>
+<edge source="Emerging Software open source" target="BotHawk: An Approach for Bots Detection in Open Source Software Projects"/>
+<edge source="Emerging Software open source" target="Open Source Software Development Challenges: A Systematic Literature Review on GitHub"/>
+<edge source="Emerging Software open source" target="Bug shallowness in open-source, Macintosh software"/>
+<edge source="Emerging Software open source" target="sanusanth/c-basic-programs"/>
+<edge source="Emerging Software open source" target="techjarves/techjarves"/>
+<edge source="Emerging Software open source" target="dnif-archive/docker-snort"/>
 </graph></graphml>
