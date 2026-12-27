@@ -400,6 +400,14 @@
             "lenguaje": "Shell",
             "resumen": "Snort is an open-source, free and lightweight network intrusion detection system (NIDS) software for Linux and Windows to detect emerging threats. This container is designed to run snort with standard configurations and forward logs to the DNIF Adapter (AD) over the http API.",
             "fuente": "https://github.com/dnif-archive/docker-snort"
+        },
+        {
+            "fecha": "2026-12-27 08:01:37",
+            "tipo": "investigacion_cientifica",
+            "tema": "shallowness Macintosh open source",
+            "titulo": "OpenPodcar: an Open Source Vehicle for Self-Driving Car Research",
+            "resumen": "OpenPodcar is a low-cost, open source hardware and software, autonomous vehicle research platform based on an off-the-shelf, hard-canopy, mobility scooter donor vehicle. Hardware and software build instructions are provided to convert the donor vehicle into a low-cost and fully autonomous platform. The open platform consists of (a) hardware components: CAD designs, bill of materials, and build instructions; (b) Arduino, ROS and Gazebo control and simulation software files which provide standard ROS interfaces and simulation of the vehicle; and (c) higher-level ROS software implementations and configurations of standard robot autonomous planning and control, including the move_base interface with Timed-Elastic-Band planner which enacts commands to drive the vehicle from a current to a desired pose around obstacles. The vehicle is large enough to transport a human passenger or similar load at speeds up to 15km/h, for example for use as a last-mile autonomous taxi service or to transport delivery containers similarly around a city center. It is small and safe enough to be parked in a standard research lab and be used for realistic human-vehicle interaction studies. System build cost from new components is around USD7,000 in total in 2022. OpenPodcar thus provides a good balance between real world utility, safety, cost and research convenience.",
+            "fuente": "http://arxiv.org/abs/2205.04454v2"
         }
     ]
 }
