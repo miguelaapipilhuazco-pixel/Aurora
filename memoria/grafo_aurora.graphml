@@ -226,6 +226,25 @@
   <data key="d0">paper</data>
   <data key="d1">http://arxiv.org/abs/2612.29823v1</data>
 </node>
+<node id="Vehicle Research open source">
+  <data key="d0">tema_semilla</data>
+</node>
+<node id="Car Detection using Unmanned Aerial Vehicles: Comparison between Faster R-CNN and YOLOv3">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/1812.10968v1</data>
+</node>
+<node id="microsoft/AirSim">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/microsoft/AirSim</data>
+</node>
+<node id="soda-auto/soda-sim">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/soda-auto/soda-sim</data>
+</node>
+<node id="microsoft/MegaDetector">
+  <data key="d0">herramienta</data>
+  <data key="d1">https://github.com/microsoft/MegaDetector</data>
+</node>
 <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"/>
 <edge source="cloud automation AI agent" target="Foundations of GenIR"/>
 <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems"/>
@@ -274,4 +293,8 @@
 <edge source="Emerging Software open source" target="techjarves/techjarves"/>
 <edge source="Emerging Software open source" target="dnif-archive/docker-snort"/>
 <edge source="shallowness Macintosh open source" target="OpenPodcar: an Open Source Vehicle for Self-Driving Car Research"/>
+<edge source="Vehicle Research open source" target="Car Detection using Unmanned Aerial Vehicles: Comparison between Faster R-CNN and YOLOv3"/>
+<edge source="Vehicle Research open source" target="microsoft/AirSim"/>
+<edge source="Vehicle Research open source" target="soda-auto/soda-sim"/>
+<edge source="Vehicle Research open source" target="microsoft/MegaDetector"/>
 </graph></graphml>

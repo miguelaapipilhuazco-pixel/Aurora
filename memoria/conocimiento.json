@@ -416,6 +416,41 @@
             "titulo": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
             "resumen": "Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have made AI systems potentially deployable at an unprecedented scale in industry. This raises significant challenges for those who design, develop and, more importantly, deploy AI and Machine Learning systems and technologies in safety-critical domains. In this paper, I argue that neurosymbolic AI is a natural architecture for agentic AI systems that combines LLM agility and flexibility with provable guarantees offered by symbolic formal methods like automated reasoning. I illustrate the argument by a staged software engineering-grounded workflow (NeSyOps) and two examples: an airline refund policy and Dijkstra's Dining Philosophers problem. This shows how neurosymbolic verification helps align agentic AI systems with requirements, regulations, and industry standards and demands.",
             "fuente": "http://arxiv.org/abs/2612.29823v1"
+        },
+        {
+            "fecha": "2026-12-28 20:31:14",
+            "tipo": "investigacion_cientifica",
+            "tema": "Vehicle Research open source",
+            "titulo": "Car Detection using Unmanned Aerial Vehicles: Comparison between Faster R-CNN and YOLOv3",
+            "resumen": "Unmanned Aerial Vehicles are increasingly being used in surveillance and traffic monitoring thanks to their high mobility and ability to cover areas at different altitudes and locations. One of the major challenges is to use aerial images to accurately detect cars and count them in real-time for traffic monitoring purposes. Several deep learning techniques were recently proposed based on convolution neural network (CNN) for real-time classification and recognition in computer vision. However, their performance depends on the scenarios where they are used. In this paper, we investigate the performance of two state-of-the-art CNN algorithms, namely Faster R-CNN and YOLOv3, in the context of car detection from aerial images. We trained and tested these two models on a large car dataset taken from UAVs. We demonstrated in this paper that YOLOv3 outperforms Faster R-CNN in sensitivity and processing time, although they are comparable in the precision metric.",
+            "fuente": "http://arxiv.org/abs/1812.10968v1"
+        },
+        {
+            "fecha": "2026-12-28 20:31:15",
+            "tipo": "herramienta_github",
+            "tema": "Vehicle Research open source",
+            "titulo": "microsoft/AirSim",
+            "lenguaje": "C++",
+            "resumen": "Open source simulator for autonomous vehicles built on Unreal Engine / Unity, from Microsoft AI & Research",
+            "fuente": "https://github.com/microsoft/AirSim"
+        },
+        {
+            "fecha": "2026-12-28 20:31:15",
+            "tipo": "herramienta_github",
+            "tema": "Vehicle Research open source",
+            "titulo": "soda-auto/soda-sim",
+            "lenguaje": "C++",
+            "resumen": "Open-source vehicle and robotics simulator for research.",
+            "fuente": "https://github.com/soda-auto/soda-sim"
+        },
+        {
+            "fecha": "2026-12-28 20:31:15",
+            "tipo": "herramienta_github",
+            "tema": "Vehicle Research open source",
+            "titulo": "microsoft/MegaDetector",
+            "lenguaje": "Python",
+            "resumen": "MegaDetector V6 — Microsoft AI for Good Lab's open-source model that detects animals, people, and vehicles in camera-trap images, filtering blanks to speed wildlife research.",
+            "fuente": "https://github.com/microsoft/MegaDetector"
         }
     ]
 }
