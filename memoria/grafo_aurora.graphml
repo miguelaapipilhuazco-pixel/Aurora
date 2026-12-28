@@ -222,12 +222,17 @@
   <data key="d0">paper</data>
   <data key="d1">http://arxiv.org/abs/2205.04454v2</data>
 </node>
+<node id="Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment">
+  <data key="d0">paper</data>
+  <data key="d1">http://arxiv.org/abs/2612.29823v1</data>
+</node>
 <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"/>
 <edge source="cloud automation AI agent" target="Foundations of GenIR"/>
 <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems"/>
 <edge source="cloud automation AI agent" target="langgenius/dify"/>
 <edge source="cloud automation AI agent" target="droidrun/mobilerun"/>
 <edge source="cloud automation AI agent" target="baserow/baserow"/>
+<edge source="cloud automation AI agent" target="Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment"/>
 <edge source="local neural network optimization cpu" target="Predicting concentration levels of air pollutants by transfer learning and recurrent neural network"/>
 <edge source="local neural network optimization cpu" target="Masked Conditional Neural Networks for Audio Classification"/>
 <edge source="local neural network optimization cpu" target="Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set"/>
