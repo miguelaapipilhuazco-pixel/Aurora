@@ -250,6 +250,33 @@
     <node id="NeSyOps NeSyOps open source">
       <data key="d0">tema_semilla</data>
     </node>
+    <node id="Deployment Deployment open source">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="Operational AI Deployment Assurance: Governance-State Orchestration Under Threshold-Sensitive Deployment Conditions -- A Governance Framework for High-Stakes AI Systems">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2605.27827v1</data>
+    </node>
+    <node id="A Flexible and Secure Deployment Framework for Distributed Applications">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/1006.4549v1</data>
+    </node>
+    <node id="Deployment Calculation and Analysis for a Fail-Operational Automotive Platform">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/1404.7763v2</data>
+    </node>
+    <node id="coollabsio/coolify">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/coollabsio/coolify</data>
+    </node>
+    <node id="Dokploy/dokploy">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/Dokploy/dokploy</data>
+    </node>
+    <node id="openobserve/openobserve">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/openobserve/openobserve</data>
+    </node>
     <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services" />
     <edge source="cloud automation AI agent" target="Foundations of GenIR" />
     <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems" />
@@ -302,5 +329,11 @@
     <edge source="Vehicle Research open source" target="microsoft/AirSim" />
     <edge source="Vehicle Research open source" target="soda-auto/soda-sim" />
     <edge source="Vehicle Research open source" target="microsoft/MegaDetector" />
+    <edge source="Deployment Deployment open source" target="Operational AI Deployment Assurance: Governance-State Orchestration Under Threshold-Sensitive Deployment Conditions -- A Governance Framework for High-Stakes AI Systems" />
+    <edge source="Deployment Deployment open source" target="A Flexible and Secure Deployment Framework for Distributed Applications" />
+    <edge source="Deployment Deployment open source" target="Deployment Calculation and Analysis for a Fail-Operational Automotive Platform" />
+    <edge source="Deployment Deployment open source" target="coollabsio/coolify" />
+    <edge source="Deployment Deployment open source" target="Dokploy/dokploy" />
+    <edge source="Deployment Deployment open source" target="openobserve/openobserve" />
   </graph>
 </graphml>

@@ -451,6 +451,57 @@
             "lenguaje": "Python",
             "resumen": "MegaDetector V6 — Microsoft AI for Good Lab's open-source model that detects animals, people, and vehicles in camera-trap images, filtering blanks to speed wildlife research.",
             "fuente": "https://github.com/microsoft/MegaDetector"
+        },
+        {
+            "fecha": "2027-01-01 21:56:31",
+            "tipo": "investigacion_cientifica",
+            "tema": "Deployment Deployment open source",
+            "titulo": "Operational AI Deployment Assurance: Governance-State Orchestration Under Threshold-Sensitive Deployment Conditions -- A Governance Framework for High-Stakes AI Systems",
+            "resumen": "AI governance frameworks increasingly emphasize fairness, transparency, accountability, and lifecycle risk management in high-stakes domains. However, many current approaches remain observational, relying on static metric reporting, post-hoc auditing, and monitoring dashboards without directly governing deployment readiness, remediation progression, escalation states, or assurance-driven deployment control. This paper introduces Operational AI Deployment Assurance (OADA), a governance framework for translating fairness disagreement, subgroup instability, threshold sensitivity, remediation outcomes, and operational uncertainty into deployment-oriented assurance decisions. Building on prior work on the Fairness Disagreement Index (FDI) and FairRisk-FDI, OADA reframes governance uncertainty as an operational concern within AI deployment pipelines rather than a byproduct of metric disagreement. The framework introduces Deployment Assurance Scores, Deployment Readiness Classifications, Threshold Stability Zones, Governance Escalation States, and remediation-aware assurance progression. These constructs support lifecycle-oriented governance decisions across high-stakes settings by connecting evaluation outputs to deployment-state interpretation, reassessment, escalation, and operational control. Through deployment-oriented evaluation across facial recognition systems, with discussion extended to healthcare AI as a representative high-stakes domain, the paper demonstrates how systems may appear acceptable under isolated fairness or performance metrics while still exhibiting instability that affects deployment readiness. The proposed framework positions operational deployment assurance as a governance layer between evaluation and real-world AI deployment.",
+            "fuente": "http://arxiv.org/abs/2605.27827v1"
+        },
+        {
+            "fecha": "2027-01-01 21:56:31",
+            "tipo": "investigacion_cientifica",
+            "tema": "Deployment Deployment open source",
+            "titulo": "A Flexible and Secure Deployment Framework for Distributed Applications",
+            "resumen": "This paper describes an implemented system which is designed to support the deployment of applications offering distributed services, comprising a number of distributed components. This is achieved by creating high level placement and topology descriptions which drive tools that deploy applications consisting of components running on multiple hosts. The system addresses issues of heterogeneity by providing abstractions over host-specific attributes yielding a homogeneous run-time environment into which components may be deployed. The run-time environments provide secure binding mechanisms that permit deployed components to bind to stored data and services on the hosts on which they are running.",
+            "fuente": "http://arxiv.org/abs/1006.4549v1"
+        },
+        {
+            "fecha": "2027-01-01 21:56:31",
+            "tipo": "investigacion_cientifica",
+            "tema": "Deployment Deployment open source",
+            "titulo": "Deployment Calculation and Analysis for a Fail-Operational Automotive Platform",
+            "resumen": "In domains like automotive, safety-critical features are increasingly realized by software. Some features might even require fail-operational behavior, so that they must be provided even in the presence of random hardware failures. A new fault-tolerant SW/HW architecture for electric vehicles provides inherent safety capabilities that enable fail-operational features. In this paper we introduce a formal model of this architecture and an approach to calculate valid deployments of mixed-critical software-components to the execution nodes, while ensuring fail-operational behavior of certain components. Calculated redeployments cover the cases in which faulty execution nodes have to be isolated. This allows to formally analyze which set of features can be provided under decreasing available execution resources.",
+            "fuente": "http://arxiv.org/abs/1404.7763v2"
+        },
+        {
+            "fecha": "2027-01-01 21:56:33",
+            "tipo": "herramienta_github",
+            "tema": "Deployment Deployment open source",
+            "titulo": "coollabsio/coolify",
+            "lenguaje": "PHP",
+            "resumen": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
+            "fuente": "https://github.com/coollabsio/coolify"
+        },
+        {
+            "fecha": "2027-01-01 21:56:33",
+            "tipo": "herramienta_github",
+            "tema": "Deployment Deployment open source",
+            "titulo": "Dokploy/dokploy",
+            "lenguaje": "TypeScript",
+            "resumen": "Open Source Alternative to Vercel, Netlify and Heroku.",
+            "fuente": "https://github.com/Dokploy/dokploy"
+        },
+        {
+            "fecha": "2027-01-01 21:56:33",
+            "tipo": "herramienta_github",
+            "tema": "Deployment Deployment open source",
+            "titulo": "openobserve/openobserve",
+            "lenguaje": "TypeScript",
+            "resumen": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
+            "fuente": "https://github.com/openobserve/openobserve"
         }
     ]
 }
