@@ -1,303 +1,306 @@
 <?xml version='1.0' encoding='utf-8'?>
-<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="node" attr.name="url" attr.type="string"/>
-<key id="d0" for="node" attr.name="tipo" attr.type="string"/>
-<graph edgedefault="undirected"><node id="cloud automation AI agent">
-  <data key="d0">tema_semilla</data>
-</node>
-<node id="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2411.03376v1</data>
-</node>
-<node id="Foundations of GenIR">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2501.02842v1</data>
-</node>
-<node id="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2507.07671v1</data>
-</node>
-<node id="langgenius/dify">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/langgenius/dify</data>
-</node>
-<node id="droidrun/mobilerun">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/droidrun/mobilerun</data>
-</node>
-<node id="baserow/baserow">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/baserow/baserow</data>
-</node>
-<node id="local neural network optimization cpu">
-  <data key="d0">tema_semilla</data>
-</node>
-<node id="Predicting concentration levels of air pollutants by transfer learning and recurrent neural network">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2502.01654v1</data>
-</node>
-<node id="Masked Conditional Neural Networks for Audio Classification">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/1803.02421v2</data>
-</node>
-<node id="Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2206.13211v2</data>
-</node>
-<node id="AnasOujja/LocalAI">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/AnasOujja/LocalAI</data>
-</node>
-<node id="open source robotics simulation framework">
-  <data key="d0">tema_semilla</data>
-</node>
-<node id="Envisioning Agentic Robotics: A New Era of Robotic Systems">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2611.18359v3</data>
-</node>
-<node id="HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2611.11789v1</data>
-</node>
-<node id="Evaluating Gemini Robotics Policies in a Veo World Simulator">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2512.10675v2</data>
-</node>
-<node id="PetoiCamp/OpenCat-Quadruped-Robot">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/PetoiCamp/OpenCat-Quadruped-Robot</data>
-</node>
-<node id="mani-skill/ManiSkill">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/mani-skill/ManiSkill</data>
-</node>
-<node id="PetoiCamp/OpenCatEsp32-Quadruped-Robot">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot</data>
-</node>
-<node id="open source electronic circuit simulation python">
-  <data key="d0">tema_semilla</data>
-</node>
-<node id="FairHealth: An Open-Source Python Library for Trustworthy Healthcare AI in Low-Resource Settings">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2605.08198v1</data>
-</node>
-<node id="ePython: An implementation of Python for the many-core Epiphany coprocessor">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2010.14827v1</data>
-</node>
-<node id="Social Network Analysis: From Graph Theory to Applications with Python">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2102.10014v1</data>
-</node>
-<node id="wachin/AI-Powered-Electronics-Design-Platform">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/wachin/AI-Powered-Electronics-Design-Platform</data>
-</node>
-<node id="Python Python open source">
-  <data key="d0">tema_semilla</data>
-</node>
-<node id="tensorflow/tensorflow">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/tensorflow/tensorflow</data>
-</node>
-<node id="521xueweihan/HelloGitHub">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/521xueweihan/HelloGitHub</data>
-</node>
-<node id="Shubhamsaboo/awesome-llm-apps">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/Shubhamsaboo/awesome-llm-apps</data>
-</node>
-<node id="progressive web app dynamic interface generation">
-  <data key="d0">tema_semilla</data>
-</node>
-<node id="Progressive Generation of Long Text with Pretrained Language Models">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2006.15720v2</data>
-</node>
-<node id="Fragment-Based Test Generation For Web Apps">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2110.14043v2</data>
-</node>
-<node id="Autonomic html interface generator for web applications">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/1202.2427v1</data>
-</node>
-<node id="Progressive Language open source">
-  <data key="d0">tema_semilla</data>
-</node>
-<node id="MameLoshnLM: Yiddish Language Model and Evaluation Benchmark">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2608.05850v2</data>
-</node>
-<node id="LangFair: A Python Package for Assessing Bias and Fairness in Large Language Model Use Cases">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2501.03112v1</data>
-</node>
-<node id="jettbrains/-L-">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/jettbrains/-L-</data>
-</node>
-<node id="RainBowLuoCS/OpenOmni">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/RainBowLuoCS/OpenOmni</data>
-</node>
-<node id="dmux/OpenArchFlow">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/dmux/OpenArchFlow</data>
-</node>
-<node id="Fairness Python open source">
-  <data key="d0">tema_semilla</data>
-</node>
-<node id="zszszszsz/.config">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/zszszszsz/.config</data>
-</node>
-<node id="thu-coai/cotk">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/thu-coai/cotk</data>
-</node>
-<node id="akashaero/Intrinsic-Value-Calculator">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/akashaero/Intrinsic-Value-Calculator</data>
-</node>
-<node id="autonomous coding self-healing software">
-  <data key="d0">tema_semilla</data>
-</node>
-<node id="Developers Perception of Peer Code Review in Research Software Development">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2109.10971v1</data>
-</node>
-<node id="Adaptive Immunity for Software: Towards Autonomous Self-healing Systems">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2101.02534v1</data>
-</node>
-<node id="Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/1911.04016v2</data>
-</node>
-<node id="chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020</data>
-</node>
-<node id="rust-spielberg/G.L.A.S.S">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/rust-spielberg/G.L.A.S.S</data>
-</node>
-<node id="ArtemisAI/SWE-Squad">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/ArtemisAI/SWE-Squad</data>
-</node>
-<node id="Emerging Software open source">
-  <data key="d0">tema_semilla</data>
-</node>
-<node id="BotHawk: An Approach for Bots Detection in Open Source Software Projects">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2307.13386v1</data>
-</node>
-<node id="Open Source Software Development Challenges: A Systematic Literature Review on GitHub">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2003.10750v3</data>
-</node>
-<node id="Bug shallowness in open-source, Macintosh software">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/cs/0407051v2</data>
-</node>
-<node id="sanusanth/c-basic-programs">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/sanusanth/c-basic-programs</data>
-</node>
-<node id="techjarves/techjarves">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/techjarves/techjarves</data>
-</node>
-<node id="dnif-archive/docker-snort">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/dnif-archive/docker-snort</data>
-</node>
-<node id="shallowness Macintosh open source">
-  <data key="d0">tema_semilla</data>
-</node>
-<node id="OpenPodcar: an Open Source Vehicle for Self-Driving Car Research">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2205.04454v2</data>
-</node>
-<node id="Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/2612.29823v1</data>
-</node>
-<node id="Vehicle Research open source">
-  <data key="d0">tema_semilla</data>
-</node>
-<node id="Car Detection using Unmanned Aerial Vehicles: Comparison between Faster R-CNN and YOLOv3">
-  <data key="d0">paper</data>
-  <data key="d1">http://arxiv.org/abs/1812.10968v1</data>
-</node>
-<node id="microsoft/AirSim">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/microsoft/AirSim</data>
-</node>
-<node id="soda-auto/soda-sim">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/soda-auto/soda-sim</data>
-</node>
-<node id="microsoft/MegaDetector">
-  <data key="d0">herramienta</data>
-  <data key="d1">https://github.com/microsoft/MegaDetector</data>
-</node>
-<node id="NeSyOps NeSyOps open source">
-  <data key="d0">tema_semilla</data>
-</node>
-<edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services"/>
-<edge source="cloud automation AI agent" target="Foundations of GenIR"/>
-<edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems"/>
-<edge source="cloud automation AI agent" target="langgenius/dify"/>
-<edge source="cloud automation AI agent" target="droidrun/mobilerun"/>
-<edge source="cloud automation AI agent" target="baserow/baserow"/>
-<edge source="cloud automation AI agent" target="Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment"/>
-<edge source="local neural network optimization cpu" target="Predicting concentration levels of air pollutants by transfer learning and recurrent neural network"/>
-<edge source="local neural network optimization cpu" target="Masked Conditional Neural Networks for Audio Classification"/>
-<edge source="local neural network optimization cpu" target="Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set"/>
-<edge source="local neural network optimization cpu" target="AnasOujja/LocalAI"/>
-<edge source="open source robotics simulation framework" target="Envisioning Agentic Robotics: A New Era of Robotic Systems"/>
-<edge source="open source robotics simulation framework" target="HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks"/>
-<edge source="open source robotics simulation framework" target="Evaluating Gemini Robotics Policies in a Veo World Simulator"/>
-<edge source="open source robotics simulation framework" target="PetoiCamp/OpenCat-Quadruped-Robot"/>
-<edge source="open source robotics simulation framework" target="mani-skill/ManiSkill"/>
-<edge source="open source robotics simulation framework" target="PetoiCamp/OpenCatEsp32-Quadruped-Robot"/>
-<edge source="open source electronic circuit simulation python" target="FairHealth: An Open-Source Python Library for Trustworthy Healthcare AI in Low-Resource Settings"/>
-<edge source="open source electronic circuit simulation python" target="ePython: An implementation of Python for the many-core Epiphany coprocessor"/>
-<edge source="open source electronic circuit simulation python" target="Social Network Analysis: From Graph Theory to Applications with Python"/>
-<edge source="open source electronic circuit simulation python" target="wachin/AI-Powered-Electronics-Design-Platform"/>
-<edge source="Python Python open source" target="tensorflow/tensorflow"/>
-<edge source="Python Python open source" target="521xueweihan/HelloGitHub"/>
-<edge source="Python Python open source" target="Shubhamsaboo/awesome-llm-apps"/>
-<edge source="progressive web app dynamic interface generation" target="Progressive Generation of Long Text with Pretrained Language Models"/>
-<edge source="progressive web app dynamic interface generation" target="Fragment-Based Test Generation For Web Apps"/>
-<edge source="progressive web app dynamic interface generation" target="Autonomic html interface generator for web applications"/>
-<edge source="Progressive Language open source" target="MameLoshnLM: Yiddish Language Model and Evaluation Benchmark"/>
-<edge source="Progressive Language open source" target="LangFair: A Python Package for Assessing Bias and Fairness in Large Language Model Use Cases"/>
-<edge source="Progressive Language open source" target="jettbrains/-L-"/>
-<edge source="Progressive Language open source" target="RainBowLuoCS/OpenOmni"/>
-<edge source="Progressive Language open source" target="dmux/OpenArchFlow"/>
-<edge source="Fairness Python open source" target="zszszszsz/.config"/>
-<edge source="Fairness Python open source" target="thu-coai/cotk"/>
-<edge source="Fairness Python open source" target="akashaero/Intrinsic-Value-Calculator"/>
-<edge source="autonomous coding self-healing software" target="Developers Perception of Peer Code Review in Research Software Development"/>
-<edge source="autonomous coding self-healing software" target="Adaptive Immunity for Software: Towards Autonomous Self-healing Systems"/>
-<edge source="autonomous coding self-healing software" target="Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society"/>
-<edge source="autonomous coding self-healing software" target="chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020"/>
-<edge source="autonomous coding self-healing software" target="rust-spielberg/G.L.A.S.S"/>
-<edge source="autonomous coding self-healing software" target="ArtemisAI/SWE-Squad"/>
-<edge source="Emerging Software open source" target="BotHawk: An Approach for Bots Detection in Open Source Software Projects"/>
-<edge source="Emerging Software open source" target="Open Source Software Development Challenges: A Systematic Literature Review on GitHub"/>
-<edge source="Emerging Software open source" target="Bug shallowness in open-source, Macintosh software"/>
-<edge source="Emerging Software open source" target="sanusanth/c-basic-programs"/>
-<edge source="Emerging Software open source" target="techjarves/techjarves"/>
-<edge source="Emerging Software open source" target="dnif-archive/docker-snort"/>
-<edge source="shallowness Macintosh open source" target="OpenPodcar: an Open Source Vehicle for Self-Driving Car Research"/>
-<edge source="Vehicle Research open source" target="Car Detection using Unmanned Aerial Vehicles: Comparison between Faster R-CNN and YOLOv3"/>
-<edge source="Vehicle Research open source" target="microsoft/AirSim"/>
-<edge source="Vehicle Research open source" target="soda-auto/soda-sim"/>
-<edge source="Vehicle Research open source" target="microsoft/MegaDetector"/>
-</graph></graphml>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="node" attr.name="url" attr.type="string" />
+  <key id="d0" for="node" attr.name="tipo" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="cloud automation AI agent">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2411.03376v1</data>
+    </node>
+    <node id="Foundations of GenIR">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2501.02842v1</data>
+    </node>
+    <node id="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2507.07671v1</data>
+    </node>
+    <node id="langgenius/dify">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/langgenius/dify</data>
+    </node>
+    <node id="droidrun/mobilerun">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/droidrun/mobilerun</data>
+    </node>
+    <node id="baserow/baserow">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/baserow/baserow</data>
+    </node>
+    <node id="local neural network optimization cpu">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="Predicting concentration levels of air pollutants by transfer learning and recurrent neural network">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2502.01654v1</data>
+    </node>
+    <node id="Masked Conditional Neural Networks for Audio Classification">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/1803.02421v2</data>
+    </node>
+    <node id="Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2206.13211v2</data>
+    </node>
+    <node id="AnasOujja/LocalAI">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/AnasOujja/LocalAI</data>
+    </node>
+    <node id="open source robotics simulation framework">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="Envisioning Agentic Robotics: A New Era of Robotic Systems">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2611.18359v3</data>
+    </node>
+    <node id="HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2611.11789v1</data>
+    </node>
+    <node id="Evaluating Gemini Robotics Policies in a Veo World Simulator">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2512.10675v2</data>
+    </node>
+    <node id="PetoiCamp/OpenCat-Quadruped-Robot">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/PetoiCamp/OpenCat-Quadruped-Robot</data>
+    </node>
+    <node id="mani-skill/ManiSkill">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/mani-skill/ManiSkill</data>
+    </node>
+    <node id="PetoiCamp/OpenCatEsp32-Quadruped-Robot">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot</data>
+    </node>
+    <node id="open source electronic circuit simulation python">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="FairHealth: An Open-Source Python Library for Trustworthy Healthcare AI in Low-Resource Settings">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2605.08198v1</data>
+    </node>
+    <node id="ePython: An implementation of Python for the many-core Epiphany coprocessor">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2010.14827v1</data>
+    </node>
+    <node id="Social Network Analysis: From Graph Theory to Applications with Python">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2102.10014v1</data>
+    </node>
+    <node id="wachin/AI-Powered-Electronics-Design-Platform">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/wachin/AI-Powered-Electronics-Design-Platform</data>
+    </node>
+    <node id="Python Python open source">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="tensorflow/tensorflow">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/tensorflow/tensorflow</data>
+    </node>
+    <node id="521xueweihan/HelloGitHub">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/521xueweihan/HelloGitHub</data>
+    </node>
+    <node id="Shubhamsaboo/awesome-llm-apps">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/Shubhamsaboo/awesome-llm-apps</data>
+    </node>
+    <node id="progressive web app dynamic interface generation">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="Progressive Generation of Long Text with Pretrained Language Models">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2006.15720v2</data>
+    </node>
+    <node id="Fragment-Based Test Generation For Web Apps">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2110.14043v2</data>
+    </node>
+    <node id="Autonomic html interface generator for web applications">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/1202.2427v1</data>
+    </node>
+    <node id="Progressive Language open source">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="MameLoshnLM: Yiddish Language Model and Evaluation Benchmark">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2608.05850v2</data>
+    </node>
+    <node id="LangFair: A Python Package for Assessing Bias and Fairness in Large Language Model Use Cases">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2501.03112v1</data>
+    </node>
+    <node id="jettbrains/-L-">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/jettbrains/-L-</data>
+    </node>
+    <node id="RainBowLuoCS/OpenOmni">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/RainBowLuoCS/OpenOmni</data>
+    </node>
+    <node id="dmux/OpenArchFlow">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/dmux/OpenArchFlow</data>
+    </node>
+    <node id="Fairness Python open source">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="zszszszsz/.config">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/zszszszsz/.config</data>
+    </node>
+    <node id="thu-coai/cotk">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/thu-coai/cotk</data>
+    </node>
+    <node id="akashaero/Intrinsic-Value-Calculator">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/akashaero/Intrinsic-Value-Calculator</data>
+    </node>
+    <node id="autonomous coding self-healing software">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="Developers Perception of Peer Code Review in Research Software Development">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2109.10971v1</data>
+    </node>
+    <node id="Adaptive Immunity for Software: Towards Autonomous Self-healing Systems">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2101.02534v1</data>
+    </node>
+    <node id="Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/1911.04016v2</data>
+    </node>
+    <node id="chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020</data>
+    </node>
+    <node id="rust-spielberg/G.L.A.S.S">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/rust-spielberg/G.L.A.S.S</data>
+    </node>
+    <node id="ArtemisAI/SWE-Squad">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/ArtemisAI/SWE-Squad</data>
+    </node>
+    <node id="Emerging Software open source">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="BotHawk: An Approach for Bots Detection in Open Source Software Projects">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2307.13386v1</data>
+    </node>
+    <node id="Open Source Software Development Challenges: A Systematic Literature Review on GitHub">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2003.10750v3</data>
+    </node>
+    <node id="Bug shallowness in open-source, Macintosh software">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/cs/0407051v2</data>
+    </node>
+    <node id="sanusanth/c-basic-programs">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/sanusanth/c-basic-programs</data>
+    </node>
+    <node id="techjarves/techjarves">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/techjarves/techjarves</data>
+    </node>
+    <node id="dnif-archive/docker-snort">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/dnif-archive/docker-snort</data>
+    </node>
+    <node id="shallowness Macintosh open source">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="OpenPodcar: an Open Source Vehicle for Self-Driving Car Research">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2205.04454v2</data>
+    </node>
+    <node id="Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/2612.29823v1</data>
+    </node>
+    <node id="Vehicle Research open source">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="Car Detection using Unmanned Aerial Vehicles: Comparison between Faster R-CNN and YOLOv3">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/1812.10968v1</data>
+    </node>
+    <node id="microsoft/AirSim">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/microsoft/AirSim</data>
+    </node>
+    <node id="soda-auto/soda-sim">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/soda-auto/soda-sim</data>
+    </node>
+    <node id="microsoft/MegaDetector">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/microsoft/MegaDetector</data>
+    </node>
+    <node id="NeSyOps NeSyOps open source">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services" />
+    <edge source="cloud automation AI agent" target="Foundations of GenIR" />
+    <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems" />
+    <edge source="cloud automation AI agent" target="langgenius/dify" />
+    <edge source="cloud automation AI agent" target="droidrun/mobilerun" />
+    <edge source="cloud automation AI agent" target="baserow/baserow" />
+    <edge source="cloud automation AI agent" target="Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment" />
+    <edge source="local neural network optimization cpu" target="Predicting concentration levels of air pollutants by transfer learning and recurrent neural network" />
+    <edge source="local neural network optimization cpu" target="Masked Conditional Neural Networks for Audio Classification" />
+    <edge source="local neural network optimization cpu" target="Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set" />
+    <edge source="local neural network optimization cpu" target="AnasOujja/LocalAI" />
+    <edge source="open source robotics simulation framework" target="Envisioning Agentic Robotics: A New Era of Robotic Systems" />
+    <edge source="open source robotics simulation framework" target="HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks" />
+    <edge source="open source robotics simulation framework" target="Evaluating Gemini Robotics Policies in a Veo World Simulator" />
+    <edge source="open source robotics simulation framework" target="PetoiCamp/OpenCat-Quadruped-Robot" />
+    <edge source="open source robotics simulation framework" target="mani-skill/ManiSkill" />
+    <edge source="open source robotics simulation framework" target="PetoiCamp/OpenCatEsp32-Quadruped-Robot" />
+    <edge source="open source electronic circuit simulation python" target="FairHealth: An Open-Source Python Library for Trustworthy Healthcare AI in Low-Resource Settings" />
+    <edge source="open source electronic circuit simulation python" target="ePython: An implementation of Python for the many-core Epiphany coprocessor" />
+    <edge source="open source electronic circuit simulation python" target="Social Network Analysis: From Graph Theory to Applications with Python" />
+    <edge source="open source electronic circuit simulation python" target="wachin/AI-Powered-Electronics-Design-Platform" />
+    <edge source="Python Python open source" target="tensorflow/tensorflow" />
+    <edge source="Python Python open source" target="521xueweihan/HelloGitHub" />
+    <edge source="Python Python open source" target="Shubhamsaboo/awesome-llm-apps" />
+    <edge source="progressive web app dynamic interface generation" target="Progressive Generation of Long Text with Pretrained Language Models" />
+    <edge source="progressive web app dynamic interface generation" target="Fragment-Based Test Generation For Web Apps" />
+    <edge source="progressive web app dynamic interface generation" target="Autonomic html interface generator for web applications" />
+    <edge source="Progressive Language open source" target="MameLoshnLM: Yiddish Language Model and Evaluation Benchmark" />
+    <edge source="Progressive Language open source" target="LangFair: A Python Package for Assessing Bias and Fairness in Large Language Model Use Cases" />
+    <edge source="Progressive Language open source" target="jettbrains/-L-" />
+    <edge source="Progressive Language open source" target="RainBowLuoCS/OpenOmni" />
+    <edge source="Progressive Language open source" target="dmux/OpenArchFlow" />
+    <edge source="Fairness Python open source" target="zszszszsz/.config" />
+    <edge source="Fairness Python open source" target="thu-coai/cotk" />
+    <edge source="Fairness Python open source" target="akashaero/Intrinsic-Value-Calculator" />
+    <edge source="autonomous coding self-healing software" target="Developers Perception of Peer Code Review in Research Software Development" />
+    <edge source="autonomous coding self-healing software" target="Adaptive Immunity for Software: Towards Autonomous Self-healing Systems" />
+    <edge source="autonomous coding self-healing software" target="Challenges for Inclusion in Software Engineering: The Case of the Emerging Papua New Guinean Society" />
+    <edge source="autonomous coding self-healing software" target="chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020" />
+    <edge source="autonomous coding self-healing software" target="rust-spielberg/G.L.A.S.S" />
+    <edge source="autonomous coding self-healing software" target="ArtemisAI/SWE-Squad" />
+    <edge source="Emerging Software open source" target="BotHawk: An Approach for Bots Detection in Open Source Software Projects" />
+    <edge source="Emerging Software open source" target="Open Source Software Development Challenges: A Systematic Literature Review on GitHub" />
+    <edge source="Emerging Software open source" target="Bug shallowness in open-source, Macintosh software" />
+    <edge source="Emerging Software open source" target="sanusanth/c-basic-programs" />
+    <edge source="Emerging Software open source" target="techjarves/techjarves" />
+    <edge source="Emerging Software open source" target="dnif-archive/docker-snort" />
+    <edge source="shallowness Macintosh open source" target="OpenPodcar: an Open Source Vehicle for Self-Driving Car Research" />
+    <edge source="Vehicle Research open source" target="Car Detection using Unmanned Aerial Vehicles: Comparison between Faster R-CNN and YOLOv3" />
+    <edge source="Vehicle Research open source" target="microsoft/AirSim" />
+    <edge source="Vehicle Research open source" target="soda-auto/soda-sim" />
+    <edge source="Vehicle Research open source" target="microsoft/MegaDetector" />
+  </graph>
+</graphml>
