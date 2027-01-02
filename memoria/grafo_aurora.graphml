@@ -277,6 +277,29 @@
       <data key="d0">herramienta</data>
       <data key="d1">https://github.com/openobserve/openobserve</data>
     </node>
+    <node id="Platform Calculation open source">
+      <data key="d0">tema_semilla</data>
+    </node>
+    <node id="Crafting a Systematic Literature Review on Open-Source Platforms">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/1501.02482v1</data>
+    </node>
+    <node id="BEAT: An Open-Source Web-Based Open-Science Platform">
+      <data key="d0">paper</data>
+      <data key="d1">http://arxiv.org/abs/1704.02319v2</data>
+    </node>
+    <node id="Rastaman4e/-1">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/Rastaman4e/-1</data>
+    </node>
+    <node id="tiangong-lca/platform">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/tiangong-lca/platform</data>
+    </node>
+    <node id="Foadsf/OpenHertz">
+      <data key="d0">herramienta</data>
+      <data key="d1">https://github.com/Foadsf/OpenHertz</data>
+    </node>
     <edge source="cloud automation AI agent" target="An Open API Architecture to Discover the Trustworthy Explanation of Cloud AI Services" />
     <edge source="cloud automation AI agent" target="Foundations of GenIR" />
     <edge source="cloud automation AI agent" target="Multi-agent Reinforcement Learning-based In-place Scaling Engine for Edge-cloud Systems" />
@@ -335,5 +358,10 @@
     <edge source="Deployment Deployment open source" target="coollabsio/coolify" />
     <edge source="Deployment Deployment open source" target="Dokploy/dokploy" />
     <edge source="Deployment Deployment open source" target="openobserve/openobserve" />
+    <edge source="Platform Calculation open source" target="Crafting a Systematic Literature Review on Open-Source Platforms" />
+    <edge source="Platform Calculation open source" target="BEAT: An Open-Source Web-Based Open-Science Platform" />
+    <edge source="Platform Calculation open source" target="Rastaman4e/-1" />
+    <edge source="Platform Calculation open source" target="tiangong-lca/platform" />
+    <edge source="Platform Calculation open source" target="Foadsf/OpenHertz" />
   </graph>
 </graphml>
